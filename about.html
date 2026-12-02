@@ -3,7 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - Z Alterations & Bridal Sewing LLC</title>
+    <title>About Us - Z Alterations &amp; Bridal Sewing LLC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
             --header-pink: #fce1ed; /* Soft pink background */
@@ -15,16 +18,20 @@
             --dark-dark-pink: #720033; /* Dark dark pink color */
             --text-dark: #333333;
             --bg-light: #f7f9fa;
+            --border-soft: #f0d7e3;
+            --font-serif: 'Cormorant Garamond', 'Georgia', serif;
+            --font-sans: 'Plus Jakarta Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
 
-        * {
+        *, *::before, *::after {
             box-sizing: border-box;
         }
 
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: var(--font-sans);
             margin: 0;
             padding: 0;
+            top: 0px !important;
             background-color: var(--bg-light);
             color: var(--text-dark);
             line-height: 1.6;
@@ -43,7 +50,7 @@
             background-color: #ffffff;
             padding: 0;
             margin: 0;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            box-shadow: 0 2px 12px rgba(114, 0, 51, 0.06);
             border-bottom: 2px solid var(--header-pink);
             width: 100%;
         }
@@ -55,6 +62,7 @@
             display: flex;
             flex-direction: column;
             align-items: center;
+            background-color: #ffffff;
         }
 
         .header-bg-banner {
@@ -63,7 +71,8 @@
             justify-content: center;
             align-items: center;
             margin: 0;
-            padding: 5px 0;
+            padding: 8px 0 4px 0;
+            background-color: #ffffff;
         }
 
         .header-bg-banner img {
@@ -74,53 +83,56 @@
         }
 
         .header-details {
+            background-color: #ffffff;
             text-align: center;
-            margin: 10px 0 15px 0;
+            margin: 0;
+            padding: 12px 15px 18px 15px;
             display: flex;
             flex-direction: column;
             align-items: center;
-            gap: 6px;
-            padding: 0 15px;
+            gap: 7px;
             width: 100%;
         }
 
         .tagline {
-            font-family: 'Georgia', serif;
-            font-size: 1.2rem;
+            font-family: var(--font-serif);
+            font-size: 1.45rem;
             color: var(--header-text);
             font-weight: 700;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.6px;
             margin: 0;
         }
 
         .hours-badge {
             display: inline-block;
-            background-color: var(--brand-pink);
+            background: linear-gradient(135deg, var(--brand-pink), var(--dark-dark-pink));
             color: #ffffff;
-            padding: 3px 14px;
-            border-radius: 15px;
+            padding: 4px 16px;
+            border-radius: 20px;
             font-size: 0.85rem;
             font-weight: 600;
-            letter-spacing: 0.5px;
-            box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+            letter-spacing: 0.6px;
+            box-shadow: 0 2px 8px rgba(114, 0, 51, 0.15);
+            border: 1px solid rgba(197, 160, 89, 0.45);
         }
 
         .quote-text {
-            font-family: 'Georgia', serif;
+            font-family: var(--font-serif);
             font-style: italic;
-            font-size: 1rem;
+            font-size: 1.15rem;
             color: var(--dark-dark-pink);
             font-weight: 700;
             max-width: 650px;
             margin: 2px 0 0 0;
-            line-height: 1.3;
+            line-height: 1.35;
         }
 
         /* NAVIGATION BAR */
         nav {
             background-color: var(--nav-blue);
             padding: 8px 10px;
-            box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            border-bottom: 2px solid rgba(197, 160, 89, 0.55);
             position: sticky;
             top: 0;
             z-index: 1000;
@@ -141,16 +153,17 @@
             font-weight: 600;
             text-decoration: none;
             font-size: 0.95rem;
-            padding: 4px 10px;
+            padding: 4px 12px;
             border-radius: 4px;
-            transition: all 0.3s ease;
+            transition: all 0.25s ease;
             display: inline-block;
         }
 
-        nav ul li a:hover, 
+        nav ul li a:hover,
         nav ul li a.active {
             background-color: #ffffff;
             color: var(--brand-pink);
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
         }
 
         /* LANGUAGE SWITCHER STYLES */
@@ -161,7 +174,7 @@
             gap: 12px;
             margin-top: 8px;
             padding-top: 6px;
-            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            border-top: 1px solid rgba(255, 255, 255, 0.22);
             font-size: 0.88rem;
             color: #ffffff;
         }
@@ -176,146 +189,197 @@
         }
 
         .language-switcher a:hover {
-            background-color: rgba(255, 255, 255, 0.2);
+            background-color: rgba(255, 255, 255, 0.22);
             color: #ffffff;
         }
 
-        .goog-te-banner-frame.skiptranslate, 
-        .goog-te-gadget-icon, 
+        .goog-te-banner-frame.skiptranslate,
+        .goog-te-gadget-icon,
         #goog-gt-tt {
             display: none !important;
         }
-        
-        body {
-            top: 0px !important;
-        }
 
         .welcome-banner {
-            background-color: var(--header-pink);
+            background: linear-gradient(135deg, var(--header-pink) 0%, #fff0f6 50%, var(--header-pink) 100%);
             text-align: center;
-            padding: 10px;
+            padding: 18px 15px;
             border-bottom: 1px solid #f2cdd9;
         }
 
         .welcome-banner h2 {
             margin: 0;
             color: var(--header-text);
-            font-size: 1.2rem;
+            font-size: 1.55rem;
             font-weight: 700;
+            font-family: var(--font-serif);
+            letter-spacing: 0.5px;
         }
 
         /* MAIN CONTENT SECTION */
         main {
-            padding: 15px 10px;
-            max-width: 1000px;
+            padding: 32px 15px;
+            max-width: 1020px;
             margin: 0 auto;
         }
 
         .about-card {
             background: #ffffff;
-            padding: 25px 20px;
-            border-radius: 8px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            padding: 28px 22px;
+            border-radius: 10px;
+            box-shadow: 0 4px 16px rgba(114, 0, 51, 0.05);
+            border: 1px solid #f5e6ed;
+            border-top: 4px solid var(--accent-gold);
             margin-bottom: 25px;
         }
 
         .about-card h1 {
             color: var(--header-text);
-            font-size: 1.6rem;
+            font-size: 2rem;
             margin-top: 0;
-            margin-bottom: 15px;
+            margin-bottom: 12px;
             text-align: center;
-            font-family: 'Georgia', serif;
+            font-family: var(--font-serif);
+            font-weight: 700;
         }
 
         .about-card h2 {
             color: var(--header-text);
-            font-size: 1.4rem;
-            margin-top: 25px;
-            margin-bottom: 15px;
-            font-family: 'Georgia', serif;
+            font-size: 1.65rem;
+            margin-top: 28px;
+            margin-bottom: 14px;
+            font-family: var(--font-serif);
+            font-weight: 700;
+        }
+
+        .about-card p {
+            color: #444444;
+            font-size: 0.98rem;
         }
 
         .feature-badge {
             display: inline-block;
-            background-color: var(--brand-pink);
+            background: linear-gradient(135deg, var(--brand-pink), var(--dark-dark-pink));
             color: #ffffff;
-            padding: 6px 16px;
+            padding: 6px 18px;
             border-radius: 20px;
             font-size: 0.9rem;
             font-weight: 600;
-            margin: 5px 0 15px 0;
+            letter-spacing: 0.4px;
+            margin: 5px 0 18px 0;
+            border: 1px solid rgba(197, 160, 89, 0.45);
+            box-shadow: 0 2px 8px rgba(114, 0, 51, 0.12);
         }
 
         .media-container {
             text-align: center;
-            margin: 20px 0;
+            margin: 22px 0;
         }
 
-        .media-container img, 
+        .media-container img,
         .media-container video {
             width: 100%;
+            max-width: 780px;
             height: auto;
-            max-height: 450px;
+            max-height: 460px;
             object-fit: cover;
-            border-radius: 8px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            border-radius: 10px;
+            border: 2px solid var(--border-soft);
+            box-shadow: 0 6px 18px rgba(114, 0, 51, 0.08);
+            display: inline-block;
+        }
+
+        .media-container img {
+            cursor: pointer;
+            transition: transform 0.25s ease;
+        }
+
+        .media-container img:hover {
+            transform: scale(1.015);
         }
 
         .grid-highlights {
             display: grid;
             grid-template-columns: 1fr;
-            gap: 15px;
+            gap: 18px;
             margin-top: 20px;
         }
 
         .highlight-box {
-            background-color: var(--header-pink);
+            background: linear-gradient(135deg, var(--header-pink) 0%, #fff7fb 100%);
+            border: 1px solid var(--border-soft);
             border-left: 4px solid var(--brand-pink);
-            padding: 15px;
+            padding: 18px;
             border-radius: 0 8px 8px 0;
+            transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+        }
+
+        .highlight-box:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 18px rgba(114, 0, 51, 0.07);
+            border-color: rgba(197, 160, 89, 0.55);
         }
 
         body.rtl-active .highlight-box {
-            border-left: none;
+            border-left: 1px solid var(--border-soft);
             border-right: 4px solid var(--brand-pink);
             border-radius: 8px 0 0 8px;
         }
 
         .highlight-box h3 {
             margin-top: 0;
+            margin-bottom: 6px;
             color: var(--header-text);
-            font-size: 1.1rem;
+            font-family: var(--font-serif);
+            font-size: 1.3rem;
+            font-weight: 700;
         }
 
         .highlight-box p {
             margin: 0;
             color: #444444;
-            font-size: 0.9rem;
+            font-size: 0.94rem;
         }
 
         .button {
-            display: inline-block;
-            background-color: var(--brand-pink);
-            color: white;
-            padding: 8px 18px;
-            border-radius: 4px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: linear-gradient(135deg, var(--brand-pink), #c9376e);
+            color: #ffffff;
+            padding: 11px 22px;
+            border-radius: 5px;
             text-decoration: none;
             font-weight: 600;
-            font-size: 0.9rem;
-            transition: background 0.3s ease;
+            font-size: 0.95rem;
+            transition: background 0.25s ease, transform 0.2s ease, box-shadow 0.2s ease;
+            border: 1px solid rgba(197, 160, 89, 0.45);
             margin-top: 10px;
         }
 
         .button:hover {
-            background-color: #990033;
+            background: linear-gradient(135deg, #990033, var(--dark-dark-pink));
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(114, 0, 51, 0.2);
+        }
+
+        /* SCROLL REVEAL */
+        .reveal-item {
+            opacity: 0;
+            transform: translateY(16px);
+            transition: opacity 0.55s ease, transform 0.55s ease;
+        }
+
+        .reveal-item.is-visible {
+            opacity: 1;
+            transform: translateY(0);
         }
 
         /* LIGHTBOX MODAL */
         .lightbox {
             display: none;
             position: fixed;
-            z-index: 1000;
+            z-index: 2000;
             top: 0;
             left: 0;
             width: 100%;
@@ -330,7 +394,7 @@
             max-width: 90%;
             max-height: 80%;
             border-radius: 4px;
-            box-shadow: 0 5px 25px rgba(0,0,0,0.5);
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.5);
         }
 
         .lightbox-caption {
@@ -361,7 +425,7 @@
             color: var(--text-dark);
             padding: 35px 20px;
             margin-top: 25px;
-            border-top: 1px solid #f2cdd9;
+            border-top: 2px solid rgba(197, 160, 89, 0.45);
         }
 
         .footer-container {
@@ -373,6 +437,10 @@
             text-align: left;
         }
 
+        body.rtl-active .footer-container {
+            text-align: right;
+        }
+
         .footer-announcement-box {
             background: #fffdfa;
             border: 2px solid var(--accent-gold);
@@ -381,14 +449,18 @@
             border-radius: 2px;
             padding: 24px;
             width: 100%;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
             text-align: left;
+        }
+
+        body.rtl-active .footer-announcement-box {
+            text-align: right;
         }
 
         .announcement-main-title {
             color: var(--header-text);
-            font-family: 'Georgia', serif;
-            font-size: 1.35rem;
+            font-family: var(--font-serif);
+            font-size: 1.55rem;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 1.2px;
@@ -409,8 +481,8 @@
 
         .policy-section-title {
             color: var(--header-text);
-            font-family: 'Georgia', serif;
-            font-size: 0.92rem;
+            font-family: var(--font-serif);
+            font-size: 1.05rem;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.6px;
@@ -425,8 +497,8 @@
         }
 
         .announcement-thankyou {
-            font-family: 'Georgia', serif;
-            font-size: 0.82rem;
+            font-family: var(--font-serif);
+            font-size: 0.95rem;
             font-weight: 700;
             color: var(--brand-pink);
             text-transform: uppercase;
@@ -437,8 +509,8 @@
         }
 
         .announcement-shop-name {
-            font-family: 'Georgia', serif;
-            font-size: 0.88rem;
+            font-family: var(--font-serif);
+            font-size: 1rem;
             font-weight: 700;
             color: var(--header-text);
             letter-spacing: 1px;
@@ -453,8 +525,8 @@
 
         .footer-column h4 {
             color: var(--header-text);
-            font-family: 'Georgia', serif;
-            font-size: 1.8rem;
+            font-family: var(--font-serif);
+            font-size: 2rem;
             font-weight: 700;
             margin-top: 0;
             margin-bottom: 12px;
@@ -481,7 +553,7 @@
             height: auto;
             border-radius: 6px;
             margin-top: 15px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
             display: block;
             cursor: pointer;
         }
@@ -491,6 +563,10 @@
             align-items: center;
             gap: 16px;
             margin-top: 18px;
+        }
+
+        body.rtl-active .social {
+            justify-content: flex-start;
         }
 
         .social img {
@@ -522,6 +598,47 @@
             color: #666;
         }
 
+        /* MOBILE QUICK ACTION BAR */
+        .mobile-quick-bar {
+            display: none;
+        }
+
+        @media (max-width: 767px) {
+            body {
+                padding-bottom: 64px;
+            }
+
+            .mobile-quick-bar {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                z-index: 1500;
+                background: #ffffff;
+                border-top: 2px solid var(--accent-gold);
+                box-shadow: 0 -4px 14px rgba(114, 0, 51, 0.12);
+            }
+
+            .mobile-quick-bar a {
+                padding: 11px 6px;
+                font-family: var(--font-sans);
+                font-size: 0.8rem;
+                font-weight: 700;
+                color: var(--header-text);
+                text-decoration: none;
+                text-align: center;
+                border-right: 1px solid #f2cdd9;
+            }
+
+            .mobile-quick-bar a:last-child {
+                border-right: none;
+                background: var(--brand-pink);
+                color: #ffffff;
+            }
+        }
+
         /* DESKTOP MEDIA QUERIES */
         @media (min-width: 768px) {
             .header-bg-banner img {
@@ -538,13 +655,13 @@
                 padding: 5px 15px;
             }
             .welcome-banner h2 {
-                font-size: 1.5rem;
+                font-size: 1.75rem;
             }
             main {
-                padding: 30px 20px;
+                padding: 36px 20px;
             }
             .about-card {
-                padding: 30px;
+                padding: 34px 30px;
             }
             .grid-highlights {
                 grid-template-columns: 1fr 1fr;
@@ -597,7 +714,7 @@
     <header>
         <div class="header-container">
             <div class="header-bg-banner">
-                <img src="images/logo.jpg" alt="Z Alterations & Bridal Sewing LLC Logo">
+                <img src="images/logo.jpg" alt="Z Alterations &amp; Bridal Sewing LLC Logo">
             </div>
             <div class="header-details">
                 <div class="tagline">Elegance. Perfect Fit. Custom Sewing.</div>
@@ -627,11 +744,11 @@
     </nav>
 
     <section class="welcome-banner">
-        <h2>About Z Alterations & Bridal Sewing</h2>
+        <h2>About Z Alterations &amp; Bridal Sewing</h2>
     </section>
 
     <main>
-        <section class="about-card">
+        <section class="about-card reveal-item">
             <h1>About Our Work</h1>
             <div style="text-align: center;">
                 <div class="feature-badge">Open for Business in Greenfield!</div>
@@ -639,41 +756,41 @@
 
             <!-- Featured Image -->
             <div class="media-container">
-                <img src="images/image.jpg" alt="Z Alterations Workshop">
+                <img src="images/image.jpg" alt="Z Alterations Workshop" onclick="openLightbox(this)">
             </div>
 
-            <p>Welcome to <strong>Z Alterations & Bridal Sewing LLC</strong>. With over 22 years of family experience, we provide expert tailoring, clothing alterations, and custom bridal sewing for every special event.</p>
+            <p>Welcome to <strong>Z Alterations &amp; Bridal Sewing LLC</strong>. With over 22 years of family experience, we provide expert tailoring, clothing alterations, and custom bridal sewing for every special event.</p>
 
             <p>Located in Greenfield, Wisconsin, our shop is dedicated to making your clothes fit you just right. Whether you need your wedding dress fitted or quick fixes for everyday clothes, we handle every item with care and attention to detail.</p>
 
             <!-- Video Section -->
             <h2>See Our Work in Action</h2>
             <div class="media-container">
-                <video controls>
+                <video controls playsinline>
                     <source src="images/video12.MP4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
             </div>
 
             <h2>Why Choose Us?</h2>
-            
+
             <div class="grid-highlights">
-                <div class="highlight-box">
+                <div class="highlight-box reveal-item">
                     <h3>22+ Years of Experience</h3>
                     <p>Decades of family skill ensure your favorite clothes and delicate fabrics are in expert hands.</p>
                 </div>
 
-                <div class="highlight-box">
-                    <h3>Bridal & Formal Experts</h3>
+                <div class="highlight-box reveal-item">
+                    <h3>Bridal &amp; Formal Experts</h3>
                     <p>From fine lace to multi-layer wedding gowns, we specialize in high-end formal and bridal wear.</p>
                 </div>
 
-                <div class="highlight-box">
+                <div class="highlight-box reveal-item">
                     <h3>Customer Care</h3>
                     <p>We stand by our work with clear policies and a promise to make sure you are fully satisfied.</p>
                 </div>
 
-                <div class="highlight-box">
+                <div class="highlight-box reveal-item">
                     <h3>Local Community Shop</h3>
                     <p>Proudly serving Greenfield and nearby areas with friendly, personal service.</p>
                 </div>
@@ -714,7 +831,7 @@
                 <p class="announcement-thankyou">
                     Thank you for choosing us! We appreciate your business.
                 </p>
-                <div class="announcement-shop-name">Z Alterations & Bridal Sewing LLC</div>
+                <div class="announcement-shop-name">Z Alterations &amp; Bridal Sewing LLC</div>
             </div>
 
             <div class="footer-column">
@@ -725,7 +842,7 @@
                     (414) 467-2291
                 </p>
                 <p><a href="https://local.yahoo.com/info-236106218-kv-alterations-bridal-sewing-brookfield/" target="_blank" rel="noopener">Yahoo Local Listing</a></p>
-                
+
                 <img src="images/image23.jpg" alt="Garment Customization Detail" class="footer-image" onclick="openLightbox(this)">
 
                 <div class="social">
@@ -746,17 +863,24 @@
         </div>
 
         <div class="footer-bottom">
-            <div class="footer-bottom-company">Z Alterations & Bridal Sewing LLC</div>
-            <div class="footer-bottom-copy">&copy; 2026 Z Alterations & Bridal Sewing LLC. All rights reserved.</div>
+            <div class="footer-bottom-company">Z Alterations &amp; Bridal Sewing LLC</div>
+            <div class="footer-bottom-copy">&copy; 2026 Z Alterations &amp; Bridal Sewing LLC. All rights reserved.</div>
         </div>
     </footer>
+
+    <!-- Mobile Quick Action Bar -->
+    <div class="mobile-quick-bar" aria-label="Quick actions">
+        <a href="tel:4144672291">Call Shop</a>
+        <a href="#contact">Location</a>
+        <a href="services.html">Services</a>
+    </div>
 
     <script>
         function openLightbox(img) {
             const lightbox = document.getElementById('lightbox');
             const lightboxImg = document.getElementById('lightbox-img');
             const lightboxCaption = document.getElementById('lightbox-caption');
-            
+
             lightbox.style.display = 'flex';
             lightboxImg.src = img.src;
             lightboxCaption.textContent = img.alt;
@@ -787,6 +911,23 @@
                 document.body.classList.remove('rtl-active');
             }
         }
+
+        (function initScrollReveal() {
+            const items = document.querySelectorAll('.reveal-item');
+            if (!('IntersectionObserver' in window)) {
+                items.forEach((el) => el.classList.add('is-visible'));
+                return;
+            }
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.08 });
+            items.forEach((el) => observer.observe(el));
+        })();
     </script>
     <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
