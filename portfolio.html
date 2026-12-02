@@ -3,7 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio - Z Alterations & Bridal Sewing LLC</title>
+    <title>Portfolio - Z Alterations &amp; Bridal Sewing LLC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
             --header-pink: #fce1ed; /* Soft pink background */
@@ -15,17 +18,21 @@
             --dark-dark-pink: #720033; /* Dark dark pink color */
             --text-dark: #333333;
             --bg-light: #f7f9fa;
+            --border-soft: #f0d7e3;
             --deep-burgundy: #5c1428;
+            --font-serif: 'Cormorant Garamond', 'Georgia', serif;
+            --font-sans: 'Plus Jakarta Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
 
-        * {
+        *, *::before, *::after {
             box-sizing: border-box;
         }
 
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: var(--font-sans);
             margin: 0;
             padding: 0;
+            top: 0px !important;
             background-color: var(--bg-light);
             color: var(--text-dark);
             line-height: 1.6;
@@ -44,7 +51,7 @@
             background-color: #ffffff;
             padding: 0;
             margin: 0;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            box-shadow: 0 2px 12px rgba(114, 0, 51, 0.06);
             border-bottom: 2px solid var(--header-pink);
             width: 100%;
         }
@@ -56,6 +63,7 @@
             display: flex;
             flex-direction: column;
             align-items: center;
+            background-color: #ffffff;
         }
 
         .header-bg-banner {
@@ -64,7 +72,8 @@
             justify-content: center;
             align-items: center;
             margin: 0;
-            padding: 5px 0;
+            padding: 8px 0 4px 0;
+            background-color: #ffffff;
         }
 
         .header-bg-banner img {
@@ -75,53 +84,56 @@
         }
 
         .header-details {
+            background-color: #ffffff;
             text-align: center;
-            margin: 10px 0 15px 0;
+            margin: 0;
+            padding: 12px 15px 18px 15px;
             display: flex;
             flex-direction: column;
             align-items: center;
-            gap: 6px;
-            padding: 0 15px;
+            gap: 7px;
             width: 100%;
         }
 
         .tagline {
-            font-family: 'Georgia', serif;
-            font-size: 1.2rem;
+            font-family: var(--font-serif);
+            font-size: 1.45rem;
             color: var(--header-text);
             font-weight: 700;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.6px;
             margin: 0;
         }
 
         .hours-badge {
             display: inline-block;
-            background-color: var(--brand-pink);
+            background: linear-gradient(135deg, var(--brand-pink), var(--dark-dark-pink));
             color: #ffffff;
-            padding: 3px 14px;
-            border-radius: 15px;
+            padding: 4px 16px;
+            border-radius: 20px;
             font-size: 0.85rem;
             font-weight: 600;
-            letter-spacing: 0.5px;
-            box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+            letter-spacing: 0.6px;
+            box-shadow: 0 2px 8px rgba(114, 0, 51, 0.15);
+            border: 1px solid rgba(197, 160, 89, 0.45);
         }
 
         .quote-text {
-            font-family: 'Georgia', serif;
+            font-family: var(--font-serif);
             font-style: italic;
-            font-size: 1rem;
+            font-size: 1.15rem;
             color: var(--dark-dark-pink);
             font-weight: 700;
             max-width: 650px;
             margin: 2px 0 0 0;
-            line-height: 1.3;
+            line-height: 1.35;
         }
 
         /* NAVIGATION BAR */
         nav {
             background-color: var(--nav-blue);
             padding: 8px 10px;
-            box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            border-bottom: 2px solid rgba(197, 160, 89, 0.55);
             position: sticky;
             top: 0;
             z-index: 1000;
@@ -142,16 +154,17 @@
             font-weight: 600;
             text-decoration: none;
             font-size: 0.95rem;
-            padding: 4px 10px;
+            padding: 4px 12px;
             border-radius: 4px;
-            transition: all 0.3s ease;
+            transition: all 0.25s ease;
             display: inline-block;
         }
 
-        nav ul li a:hover, 
+        nav ul li a:hover,
         nav ul li a.active {
             background-color: #ffffff;
             color: var(--brand-pink);
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
         }
 
         /* LANGUAGE SWITCHER STYLES */
@@ -162,7 +175,7 @@
             gap: 12px;
             margin-top: 8px;
             padding-top: 6px;
-            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            border-top: 1px solid rgba(255, 255, 255, 0.22);
             font-size: 0.88rem;
             color: #ffffff;
         }
@@ -177,76 +190,76 @@
         }
 
         .language-switcher a:hover {
-            background-color: rgba(255, 255, 255, 0.2);
+            background-color: rgba(255, 255, 255, 0.22);
             color: #ffffff;
         }
 
-        .goog-te-banner-frame.skiptranslate, 
-        .goog-te-gadget-icon, 
+        .goog-te-banner-frame.skiptranslate,
+        .goog-te-gadget-icon,
         #goog-gt-tt {
             display: none !important;
         }
-        
-        body {
-            top: 0px !important;
-        }
 
         .welcome-banner {
-            background-color: var(--header-pink);
+            background: linear-gradient(135deg, var(--header-pink) 0%, #fff0f6 50%, var(--header-pink) 100%);
             text-align: center;
-            padding: 10px;
+            padding: 18px 15px;
             border-bottom: 1px solid #f2cdd9;
         }
 
         .welcome-banner h2 {
             margin: 0;
             color: var(--header-text);
-            font-size: 1.2rem;
+            font-size: 1.55rem;
             font-weight: 700;
+            font-family: var(--font-serif);
+            letter-spacing: 0.5px;
         }
 
         /* MAIN CONTENT LAYOUT */
         main {
-            padding: 15px 10px;
-            max-width: 1000px;
+            padding: 32px 15px;
+            max-width: 1020px;
             margin: 0 auto;
         }
 
         .portfolio-header {
             text-align: center;
-            margin-bottom: 25px;
+            margin-bottom: 24px;
         }
 
         .portfolio-header h1, .portfolio-header h2 {
-            font-size: 1.5rem;
+            font-size: 1.85rem;
             color: var(--header-text);
             margin-top: 0;
             margin-bottom: 10px;
-            font-family: 'Georgia', serif;
+            font-family: var(--font-serif);
+            font-weight: 700;
         }
 
         /* FEATURED COMMERCIAL PROJECT SPOTLIGHT */
         .featured-project-section {
             background: #ffffff;
-            border: 2px solid var(--header-pink);
-            border-top: 4px solid var(--brand-pink);
+            border: 1px solid #f5e6ed;
+            border-top: 4px solid var(--accent-gold);
             border-radius: 10px;
-            padding: 24px 20px;
-            margin-bottom: 45px;
-            box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+            padding: 26px 22px;
+            margin-bottom: 42px;
+            box-shadow: 0 6px 20px rgba(114, 0, 51, 0.06);
         }
 
         .featured-badge {
             display: inline-block;
-            background-color: var(--header-pink);
-            color: var(--brand-pink);
+            background: linear-gradient(135deg, var(--brand-pink), var(--dark-dark-pink));
+            color: #ffffff;
             font-size: 0.78rem;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 1px;
-            padding: 4px 12px;
+            padding: 4px 14px;
             border-radius: 15px;
             margin-bottom: 10px;
+            border: 1px solid rgba(197, 160, 89, 0.45);
         }
 
         .featured-project-header {
@@ -255,9 +268,10 @@
         }
 
         .featured-project-header h2 {
-            font-family: 'Georgia', serif;
+            font-family: var(--font-serif);
             color: var(--header-text);
-            font-size: 1.55rem;
+            font-size: 1.85rem;
+            font-weight: 700;
             margin: 0 0 12px 0;
         }
 
@@ -275,7 +289,8 @@
             margin: 20px auto 0 auto;
             border-radius: 8px;
             overflow: hidden;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+            border: 1px solid var(--border-soft);
             background-color: #1a1a1a;
         }
 
@@ -315,9 +330,9 @@
             position: absolute;
             top: 46%;
             transform: translateY(-50%);
-            background-color: rgba(224, 75, 130, 0.9);
+            background-color: rgba(224, 75, 130, 0.92);
             color: #ffffff;
-            border: none;
+            border: 1px solid rgba(197, 160, 89, 0.45);
             width: 42px;
             height: 42px;
             border-radius: 50%;
@@ -327,7 +342,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            transition: background 0.3s ease;
+            transition: background 0.25s ease;
         }
 
         .featured-nav-btn:hover {
@@ -355,7 +370,7 @@
             background-color: #f2cdd9;
             border-radius: 50%;
             display: inline-block;
-            transition: background-color 0.3s ease, transform 0.2s ease;
+            transition: background-color 0.25s ease, transform 0.2s ease;
         }
 
         .featured-dot.active,
@@ -388,15 +403,15 @@
             font-weight: 600;
             font-size: 0.85rem;
             cursor: pointer;
-            transition: all 0.3s ease;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+            transition: all 0.25s ease;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
         }
 
         .filter-btn:hover,
         .filter-btn.active {
-            background-color: var(--brand-pink);
+            background: linear-gradient(135deg, var(--brand-pink), #c9376e);
             color: #ffffff;
-            border-color: var(--brand-pink);
+            border-color: rgba(197, 160, 89, 0.55);
         }
 
         /* HORIZONTAL IMAGE SLIDESHOW STYLING */
@@ -440,19 +455,19 @@
             top: 45%;
             transform: translateY(-50%);
             background-color: var(--brand-pink);
-            color: white;
-            border: none;
+            color: #ffffff;
+            border: 1px solid rgba(197, 160, 89, 0.45);
             width: 40px;
             height: 40px;
             border-radius: 50%;
             font-size: 1.2rem;
             cursor: pointer;
             z-index: 10;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
             display: flex;
             align-items: center;
             justify-content: center;
-            transition: background 0.3s ease;
+            transition: background 0.25s ease;
         }
 
         .slideshow-btn:hover {
@@ -483,15 +498,17 @@
 
         .portfolio-card {
             background: #ffffff;
-            border-radius: 8px;
+            border-radius: 10px;
             overflow: hidden;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-            transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+            border: 1px solid #f5e6ed;
+            box-shadow: 0 4px 16px rgba(114, 0, 51, 0.05);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
         }
 
         .portfolio-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            transform: translateY(-4px);
+            box-shadow: 0 10px 22px rgba(114, 0, 51, 0.09);
+            border-color: rgba(197, 160, 89, 0.5);
         }
 
         .portfolio-card.hide {
@@ -510,21 +527,22 @@
         }
 
         .portfolio-card video {
-            background: #000;
+            background: #000000;
         }
 
         .portfolio-info {
-            padding: 15px;
+            padding: 16px;
         }
 
         .portfolio-tag {
             display: inline-block;
             background-color: var(--header-pink);
-            color: var(--brand-pink);
+            color: var(--header-text);
+            border: 1px solid rgba(197, 160, 89, 0.4);
             font-size: 0.75rem;
             font-weight: 700;
             text-transform: uppercase;
-            padding: 3px 8px;
+            padding: 3px 9px;
             border-radius: 4px;
             margin-bottom: 8px;
             letter-spacing: 0.5px;
@@ -532,7 +550,9 @@
 
         .portfolio-info h3 {
             color: var(--header-text);
-            font-size: 1.15rem;
+            font-family: var(--font-serif);
+            font-size: 1.35rem;
+            font-weight: 700;
             margin-top: 0;
             margin-bottom: 6px;
         }
@@ -540,15 +560,27 @@
         .portfolio-info p {
             color: #555555;
             font-size: 0.9rem;
-            line-height: 1.4;
+            line-height: 1.45;
             margin: 0;
+        }
+
+        /* SCROLL REVEAL */
+        .reveal-item {
+            opacity: 0;
+            transform: translateY(16px);
+            transition: opacity 0.55s ease, transform 0.55s ease;
+        }
+
+        .reveal-item.is-visible {
+            opacity: 1;
+            transform: translateY(0);
         }
 
         /* LIGHTBOX MODAL */
         .lightbox {
             display: none;
             position: fixed;
-            z-index: 1000;
+            z-index: 2000;
             top: 0;
             left: 0;
             width: 100%;
@@ -563,7 +595,7 @@
             max-width: 90%;
             max-height: 80%;
             border-radius: 4px;
-            box-shadow: 0 5px 25px rgba(0,0,0,0.5);
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.5);
         }
 
         .lightbox-caption {
@@ -594,7 +626,7 @@
             color: var(--text-dark);
             padding: 35px 20px;
             margin-top: 25px;
-            border-top: 1px solid #f2cdd9;
+            border-top: 2px solid rgba(197, 160, 89, 0.45);
         }
 
         .footer-container {
@@ -606,6 +638,10 @@
             text-align: left;
         }
 
+        body.rtl-active .footer-container {
+            text-align: right;
+        }
+
         .footer-announcement-box {
             background: #fffdfa;
             border: 2px solid var(--accent-gold);
@@ -614,14 +650,18 @@
             border-radius: 2px;
             padding: 24px;
             width: 100%;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
             text-align: left;
+        }
+
+        body.rtl-active .footer-announcement-box {
+            text-align: right;
         }
 
         .announcement-main-title {
             color: var(--header-text);
-            font-family: 'Georgia', serif;
-            font-size: 1.35rem;
+            font-family: var(--font-serif);
+            font-size: 1.55rem;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 1.2px;
@@ -642,8 +682,8 @@
 
         .policy-section-title {
             color: var(--header-text);
-            font-family: 'Georgia', serif;
-            font-size: 0.92rem;
+            font-family: var(--font-serif);
+            font-size: 1.05rem;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.6px;
@@ -658,8 +698,8 @@
         }
 
         .announcement-thankyou {
-            font-family: 'Georgia', serif;
-            font-size: 0.82rem;
+            font-family: var(--font-serif);
+            font-size: 0.95rem;
             font-weight: 700;
             color: var(--brand-pink);
             text-transform: uppercase;
@@ -670,8 +710,8 @@
         }
 
         .announcement-shop-name {
-            font-family: 'Georgia', serif;
-            font-size: 0.88rem;
+            font-family: var(--font-serif);
+            font-size: 1rem;
             font-weight: 700;
             color: var(--header-text);
             letter-spacing: 1px;
@@ -686,8 +726,8 @@
 
         .footer-column h4 {
             color: var(--header-text);
-            font-family: 'Georgia', serif;
-            font-size: 1.8rem;
+            font-family: var(--font-serif);
+            font-size: 2rem;
             font-weight: 700;
             margin-top: 0;
             margin-bottom: 12px;
@@ -714,8 +754,9 @@
             height: auto;
             border-radius: 6px;
             margin-top: 15px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
             display: block;
+            cursor: pointer;
         }
 
         .social {
@@ -723,6 +764,10 @@
             align-items: center;
             gap: 16px;
             margin-top: 18px;
+        }
+
+        body.rtl-active .social {
+            justify-content: flex-start;
         }
 
         .social img {
@@ -754,6 +799,48 @@
             color: #666;
         }
 
+        /* MOBILE QUICK ACTION BAR */
+        .mobile-quick-bar {
+            display: none;
+        }
+
+        @media (max-width: 767px) {
+            body {
+                padding-bottom: 64px;
+            }
+
+            .mobile-quick-bar {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                z-index: 1500;
+                background: #ffffff;
+                border-top: 2px solid var(--accent-gold);
+                box-shadow: 0 -4px 14px rgba(114, 0, 51, 0.12);
+            }
+
+            .mobile-quick-bar a {
+                padding: 11px 6px;
+                font-family: var(--font-sans);
+                font-size: 0.8rem;
+                font-weight: 700;
+                color: var(--header-text);
+                text-decoration: none;
+                text-align: center;
+                border-right: 1px solid #f2cdd9;
+            }
+
+            .mobile-quick-bar a:last-child {
+                border-right: none;
+                background: var(--brand-pink);
+                color: #ffffff;
+            }
+        }
+
+        /* DESKTOP MEDIA QUERIES */
         @media (min-width: 768px) {
             .header-bg-banner img {
                 max-width: 750px;
@@ -769,10 +856,10 @@
                 padding: 5px 15px;
             }
             .welcome-banner h2 {
-                font-size: 1.5rem;
+                font-size: 1.75rem;
             }
             main {
-                padding: 30px 20px;
+                padding: 36px 20px;
             }
             footer {
                 padding: 40px 30px;
@@ -821,7 +908,7 @@
     <header>
         <div class="header-container">
             <div class="header-bg-banner">
-                <img src="images/logo.jpg" alt="Z Alterations & Bridal Sewing LLC Logo">
+                <img src="images/logo.jpg" alt="Z Alterations &amp; Bridal Sewing LLC Logo">
             </div>
 
             <div class="header-details">
@@ -840,7 +927,7 @@
             <li><a href="portfolio.html" class="active">Portfolio</a></li>
             <li><a href="contact.html">Contact Us</a></li>
         </ul>
-        
+
         <!-- Language Selector Bar -->
         <div class="language-switcher">
             <a href="javascript:void(0)" onclick="translatePage('en')">English</a> |
@@ -852,12 +939,12 @@
     </nav>
 
     <section class="welcome-banner">
-        <h2>Our Portfolio & Work</h2>
+        <h2>Our Portfolio &amp; Work</h2>
     </section>
 
     <main>
         <!-- Featured Commercial Project Spotlight -->
-        <section class="featured-project-section">
+        <section class="featured-project-section reveal-item">
             <div class="featured-project-header">
                 <span class="featured-badge">Featured Commercial Project</span>
                 <h2>Milwaukee Rooftop Custom Exterior Upholstery</h2>
@@ -913,7 +1000,7 @@
         </section>
 
         <!-- Portfolio Header Section -->
-        <div class="portfolio-header">
+        <div class="portfolio-header reveal-item">
             <h2>Explore Our Craftsmanship</h2>
             <p style="font-size: 1rem; color: #555555; max-width: 800px; margin: 0 auto;">
                 Take a look at our recent bridal dresses, delicate lace work, and custom tailoring projects. Each piece shows our care for precision and fit.
@@ -924,7 +1011,7 @@
         <div class="filter-container">
             <button class="filter-btn active" onclick="filterPortfolio('all', this)">All Projects</button>
             <button class="filter-btn" onclick="filterPortfolio('bridal', this)">Bridal Gowns</button>
-            <button class="filter-btn" onclick="filterPortfolio('details', this)">Lace & Details</button>
+            <button class="filter-btn" onclick="filterPortfolio('details', this)">Lace &amp; Details</button>
             <button class="filter-btn" onclick="filterPortfolio('formal', this)">Formalwear</button>
             <button class="filter-btn" onclick="filterPortfolio('leather', this)">Leather</button>
             <button class="filter-btn" onclick="filterPortfolio('menswear', this)">Menswear</button>
@@ -935,13 +1022,13 @@
         <div class="slideshow-wrapper">
             <button class="slideshow-btn prev" onclick="scrollSlideshow(-1)" aria-label="Previous Slide">&#10094;</button>
             <div class="slideshow-container" id="portfolioSlideshow">
-                
+
                 <!-- Image 18 -->
                 <div class="portfolio-card" data-category="formal">
                     <img src="images/image18.JPG" alt="Jacket Tailoring" onclick="openLightbox(this)">
                     <div class="portfolio-info">
                         <span class="portfolio-tag">Formalwear</span>
-                        <h3>Jacket Tailoring & Fitting</h3>
+                        <h3>Jacket Tailoring &amp; Fitting</h3>
                         <p>Sleeve adjustments and precision tailoring for jackets and coats.</p>
                     </div>
                 </div>
@@ -950,8 +1037,8 @@
                 <div class="portfolio-card" data-category="details">
                     <img src="images/image19.JPG" alt="Lace Work" onclick="openLightbox(this)">
                     <div class="portfolio-info">
-                        <span class="portfolio-tag">Lace & Details</span>
-                        <h3>Lace Repair & Fitting</h3>
+                        <span class="portfolio-tag">Lace &amp; Details</span>
+                        <h3>Lace Repair &amp; Fitting</h3>
                         <p>Hand-sewn lace placement and hem finishing for wedding dresses.</p>
                     </div>
                 </div>
@@ -961,7 +1048,7 @@
                     <img src="images/image20.JPG" alt="Bridal Fitting" onclick="openLightbox(this)">
                     <div class="portfolio-info">
                         <span class="portfolio-tag">Bridal Alterations</span>
-                        <h3>Bustle & Bodice Fitting</h3>
+                        <h3>Bustle &amp; Bodice Fitting</h3>
                         <p>Custom bodice adjustments and secure bustle creation.</p>
                     </div>
                 </div>
@@ -1011,7 +1098,7 @@
                     <img src="images/image32.JPG" alt="Leather Repair" onclick="openLightbox(this)">
                     <div class="portfolio-info">
                         <span class="portfolio-tag">Leather Tailoring</span>
-                        <h3>Leather Repair & Refitting</h3>
+                        <h3>Leather Repair &amp; Refitting</h3>
                         <p>Heavy-duty zipper repairs and sleeve adjustments for leather jackets.</p>
                     </div>
                 </div>
@@ -1031,7 +1118,7 @@
                     <img src="images/image35.JPG" alt="Ruched Bodice" onclick="openLightbox(this)">
                     <div class="portfolio-info">
                         <span class="portfolio-tag">Formalwear Alterations</span>
-                        <h3>Ruched Bodice & Hem Fitting</h3>
+                        <h3>Ruched Bodice &amp; Hem Fitting</h3>
                         <p>Bust support, waist adjustments, and hem leveling for formal gowns.</p>
                     </div>
                 </div>
@@ -1051,7 +1138,7 @@
                     <img src="images/image37.JPG" alt="Prom Dress" onclick="openLightbox(this)">
                     <div class="portfolio-info">
                         <span class="portfolio-tag">Formalwear Alterations</span>
-                        <h3>Prom & Evening Dress Customization</h3>
+                        <h3>Prom &amp; Evening Dress Customization</h3>
                         <p>Bust fitting, side-seam tailoring, and lace-inset adjustments.</p>
                     </div>
                 </div>
@@ -1070,8 +1157,8 @@
                 <div class="portfolio-card" data-category="menswear">
                     <img src="images/image39.JPG" alt="Suit Jacket" onclick="openLightbox(this)">
                     <div class="portfolio-info">
-                        <span class="portfolio-tag">Suits & Menswear</span>
-                        <h3>Suit Jacket & Blazer Tailoring</h3>
+                        <span class="portfolio-tag">Suits &amp; Menswear</span>
+                        <h3>Suit Jacket &amp; Blazer Tailoring</h3>
                         <p>Professional sleeve shortening, shoulder fitting, and waist suppression.</p>
                     </div>
                 </div>
@@ -1080,7 +1167,7 @@
                 <div class="portfolio-card" data-category="menswear">
                     <img src="images/image40.JPG" alt="Plaid Suit" onclick="openLightbox(this)">
                     <div class="portfolio-info">
-                        <span class="portfolio-tag">Suits & Menswear</span>
+                        <span class="portfolio-tag">Suits &amp; Menswear</span>
                         <h3>Plaid Suit Jacket Tailoring</h3>
                         <p>Sleeve adjustments and precise pattern-matching for structured menswear.</p>
                     </div>
@@ -1090,8 +1177,8 @@
                 <div class="portfolio-card" data-category="menswear">
                     <img src="images/image41.JPG" alt="Floral Vest" onclick="openLightbox(this)">
                     <div class="portfolio-info">
-                        <span class="portfolio-tag">Suits & Menswear</span>
-                        <h3>Vest & Waistcoat Fitting</h3>
+                        <span class="portfolio-tag">Suits &amp; Menswear</span>
+                        <h3>Vest &amp; Waistcoat Fitting</h3>
                         <p>Side-seam adjustments and button alignment for patterned vests.</p>
                     </div>
                 </div>
@@ -1156,12 +1243,92 @@
                     </div>
                 </div>
 
+                <!-- Image 49 (Added from Capture1 - not in red line) -->
+                <div class="portfolio-card" data-category="bridal">
+                    <img src="images/image49.jpg" alt="Added Corset Back Before and After" onclick="openLightbox(this)">
+                    <div class="portfolio-info">
+                        <span class="portfolio-tag">Bridal Alterations</span>
+                        <h3>Added Corset (Before &amp; After)</h3>
+                        <p>Custom lace-up corset back added for adjustable fit and support.</p>
+                    </div>
+                </div>
+
+                <!-- Image 53 (Added from Capture1 - not in red line) -->
+                <div class="portfolio-card" data-category="formal">
+                    <img src="images/image53.jpg" alt="Burgundy Formal Gown Fitting" onclick="openLightbox(this)">
+                    <div class="portfolio-info">
+                        <span class="portfolio-tag">Formalwear</span>
+                        <h3>Burgundy Gown Fitting</h3>
+                        <p>Length and bodice tailoring for a clean, flattering silhouette.</p>
+                    </div>
+                </div>
+
+                <!-- Image 54 (Added from Capture1 - not in red line) -->
+                <div class="portfolio-card" data-category="formal">
+                    <img src="images/image54.jpg" alt="Navy Formal Gown Fitting" onclick="openLightbox(this)">
+                    <div class="portfolio-info">
+                        <span class="portfolio-tag">Formalwear</span>
+                        <h3>Navy Gown Tailoring</h3>
+                        <p>Precision hem and fit adjustments for formal evening wear.</p>
+                    </div>
+                </div>
+
+                <!-- Image 56 (Added from Capture1 - not in red line) -->
+                <div class="portfolio-card" data-category="formal">
+                    <img src="images/image56.jpg" alt="Mauve Gown Back Fitting" onclick="openLightbox(this)">
+                    <div class="portfolio-info">
+                        <span class="portfolio-tag">Formalwear</span>
+                        <h3>Evening Dress Back &amp; Hem Fit</h3>
+                        <p>Custom back and hem adjustments for smooth draping.</p>
+                    </div>
+                </div>
+
+                <!-- Image 57 (Added from Capture1 - not in red line) -->
+                <div class="portfolio-card" data-category="formal">
+                    <img src="images/image57.jpg" alt="Rust Orange Formal Dress" onclick="openLightbox(this)">
+                    <div class="portfolio-info">
+                        <span class="portfolio-tag">Formalwear</span>
+                        <h3>Formal Dress Strap &amp; Fit Work</h3>
+                        <p>Strap and bodice adjustments on a flowing formal dress.</p>
+                    </div>
+                </div>
+
+                <!-- Image 58 (Added from Capture1 - not in red line) -->
+                <div class="portfolio-card" data-category="formal">
+                    <img src="images/image58.jpg" alt="Emerald Green Formal Gown" onclick="openLightbox(this)">
+                    <div class="portfolio-info">
+                        <span class="portfolio-tag">Formalwear</span>
+                        <h3>Emerald Gown Alterations</h3>
+                        <p>Tailored length and bodice fitting for special occasions.</p>
+                    </div>
+                </div>
+
+                <!-- Image 59 (Added from Capture1 - not in red line) -->
+                <div class="portfolio-card" data-category="formal">
+                    <img src="images/image59.jpg" alt="Tailored Gown Back View" onclick="openLightbox(this)">
+                    <div class="portfolio-info">
+                        <span class="portfolio-tag">Formalwear</span>
+                        <h3>Gown Length &amp; Seam Tailoring</h3>
+                        <p>Clean hem leveling and seam adjustments for a balanced drape.</p>
+                    </div>
+                </div>
+
+                <!-- Image 60 (Added from Capture1 - not in red line) -->
+                <div class="portfolio-card" data-category="formal">
+                    <img src="images/image60.jpg" alt="Burgundy Long-Sleeve Gown Fitting" onclick="openLightbox(this)">
+                    <div class="portfolio-info">
+                        <span class="portfolio-tag">Formalwear</span>
+                        <h3>Long-Sleeve Gown Fitting</h3>
+                        <p>Sleeve and length alterations tailored for a polished finish.</p>
+                    </div>
+                </div>
+
             </div>
             <button class="slideshow-btn next" onclick="scrollSlideshow(1)" aria-label="Next Slide">&#10095;</button>
         </div>
 
         <!-- Video Gallery Section -->
-        <div class="portfolio-header" style="margin-top: 50px;">
+        <div class="portfolio-header reveal-item" style="margin-top: 50px;">
             <h2>Featured Alteration Videos</h2>
             <p style="font-size: 1rem; color: #555555; max-width: 800px; margin: 0 auto;">
                 Watch our expert tailoring processes and fitting transformations in action.
@@ -1172,46 +1339,46 @@
 
             <!-- Video 6 -->
             <div class="portfolio-card" data-category="leather">
-                <video controls preload="metadata">
+                <video controls preload="metadata" playsinline>
                     <source src="images/video6.MP4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
                 <div class="portfolio-info">
                     <span class="portfolio-tag">Video Highlight</span>
-                    <h3>Leather Repair & Zipper Replacement</h3>
+                    <h3>Leather Repair &amp; Zipper Replacement</h3>
                     <p>Heavy-duty zipper repair and leather stitching reinforcement.</p>
                 </div>
             </div>
 
             <!-- Video 7 -->
             <div class="portfolio-card" data-category="formal">
-                <video controls preload="metadata">
+                <video controls preload="metadata" playsinline>
                     <source src="images/video7.MP4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
                 <div class="portfolio-info">
                     <span class="portfolio-tag">Video Highlight</span>
-                    <h3>Denim Alteration & Waist Resizing</h3>
+                    <h3>Denim Alteration &amp; Waist Resizing</h3>
                     <p>Demonstration of waist alteration and seam adjustments on jeans.</p>
                 </div>
             </div>
 
             <!-- Video 8 -->
             <div class="portfolio-card" data-category="details">
-                <video controls preload="metadata">
+                <video controls preload="metadata" playsinline>
                     <source src="images/video8.MP4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
                 <div class="portfolio-info">
                     <span class="portfolio-tag">Video Highlight</span>
-                    <h3>Fabric Cutting & Pattern Preparation</h3>
+                    <h3>Fabric Cutting &amp; Pattern Preparation</h3>
                     <p>Expert hand-cutting techniques for delicate tulle and organza layers.</p>
                 </div>
             </div>
 
             <!-- Video 9 -->
             <div class="portfolio-card" data-category="bridal">
-                <video controls preload="metadata">
+                <video controls preload="metadata" playsinline>
                     <source src="images/video9.MP4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
@@ -1224,7 +1391,7 @@
 
             <!-- Video 10 -->
             <div class="portfolio-card" data-category="formal">
-                <video controls preload="metadata">
+                <video controls preload="metadata" playsinline>
                     <source src="images/video10.MP4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
@@ -1237,7 +1404,7 @@
 
             <!-- Video 11 -->
             <div class="portfolio-card" data-category="formal">
-                <video controls preload="metadata">
+                <video controls preload="metadata" playsinline>
                     <source src="images/video11.MP4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
@@ -1250,26 +1417,26 @@
 
             <!-- Video 12 -->
             <div class="portfolio-card" data-category="details">
-                <video controls preload="metadata">
+                <video controls preload="metadata" playsinline>
                     <source src="images/video12.MP4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
                 <div class="portfolio-info">
                     <span class="portfolio-tag">Video Highlight</span>
-                    <h3>Hand Sewing & Beaded Hem Trimming</h3>
+                    <h3>Hand Sewing &amp; Beaded Hem Trimming</h3>
                     <p>Delicate beadwork reinforcement on pearl-embroidered bridal fabric.</p>
                 </div>
             </div>
 
             <!-- Video 13 -->
             <div class="portfolio-card" data-category="details">
-                <video controls preload="metadata">
+                <video controls preload="metadata" playsinline>
                     <source src="images/video13.MP4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
                 <div class="portfolio-info">
                     <span class="portfolio-tag">Video Highlight</span>
-                    <h3>Detailed Stitching & Finishing</h3>
+                    <h3>Detailed Stitching &amp; Finishing</h3>
                     <p>Precision stitching techniques for high-end garments.</p>
                 </div>
             </div>
@@ -1307,7 +1474,7 @@
                 <p class="announcement-thankyou">
                     Thank you for choosing us! We appreciate your business.
                 </p>
-                <div class="announcement-shop-name">Z Alterations & Bridal Sewing LLC</div>
+                <div class="announcement-shop-name">Z Alterations &amp; Bridal Sewing LLC</div>
             </div>
 
             <div class="footer-column">
@@ -1318,8 +1485,8 @@
                     (414) 467-2291
                 </p>
                 <p><a href="https://local.yahoo.com/info-236106218-kv-alterations-bridal-sewing-brookfield/" target="_blank" rel="noopener">Yahoo Local Listing</a></p>
-                
-                <img src="images/image23.jpg" alt="Garment Customization Detail" class="footer-image">
+
+                <img src="images/image23.jpg" alt="Garment Customization Detail" class="footer-image" onclick="openLightbox(this)">
 
                 <div class="social">
                     <a href="https://www.facebook.com/z.alterations21/" target="_blank" rel="noopener">
@@ -1339,10 +1506,17 @@
         </div>
 
         <div class="footer-bottom">
-            <div class="footer-bottom-company">Z Alterations & Bridal Sewing LLC</div>
-            <div class="footer-bottom-copy">&copy; 2026 Z Alterations & Bridal Sewing LLC. All rights reserved.</div>
+            <div class="footer-bottom-company">Z Alterations &amp; Bridal Sewing LLC</div>
+            <div class="footer-bottom-copy">&copy; 2026 Z Alterations &amp; Bridal Sewing LLC. All rights reserved.</div>
         </div>
     </footer>
+
+    <!-- Mobile Quick Action Bar -->
+    <div class="mobile-quick-bar" aria-label="Quick actions">
+        <a href="tel:4144672291">Call Shop</a>
+        <a href="#contact">Location</a>
+        <a href="contact.html">Book Now</a>
+    </div>
 
     <script>
         /* FEATURED PROJECT SLIDESHOW CONTROLS */
@@ -1379,7 +1553,7 @@
             const lightbox = document.getElementById('lightbox');
             const lightboxImg = document.getElementById('lightbox-img');
             const lightboxCaption = document.getElementById('lightbox-caption');
-            
+
             lightbox.style.display = 'flex';
             lightboxImg.src = img.src;
             lightboxCaption.textContent = img.alt;
@@ -1440,6 +1614,23 @@
                 document.body.classList.remove('rtl-active');
             }
         }
+
+        (function initScrollReveal() {
+            const items = document.querySelectorAll('.reveal-item');
+            if (!('IntersectionObserver' in window)) {
+                items.forEach((el) => el.classList.add('is-visible'));
+                return;
+            }
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.08 });
+            items.forEach((el) => observer.observe(el));
+        })();
     </script>
     <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
