@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Services &amp; Reviews - Z Alterations &amp; Bridal Sewing LLC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
             --header-pink: #fce1ed; /* Soft pink background matching index */
@@ -16,6 +19,8 @@
             --text-dark: #333333;
             --bg-light: #f7f9fa;
             --border-soft: #f0d7e3;
+            --font-serif: 'Cormorant Garamond', 'Georgia', serif;
+            --font-sans: 'Plus Jakarta Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
 
         *, *::before, *::after {
@@ -23,7 +28,7 @@
         }
 
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: var(--font-sans);
             margin: 0;
             padding: 0;
             top: 0px !important;
@@ -45,7 +50,7 @@
             background-color: #ffffff;
             padding: 0;
             margin: 0;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            box-shadow: 0 2px 12px rgba(114, 0, 51, 0.06);
             border-bottom: 2px solid var(--header-pink);
             width: 100%;
         }
@@ -57,6 +62,7 @@
             display: flex;
             flex-direction: column;
             align-items: center;
+            background-color: #ffffff;
         }
 
         .header-bg-banner {
@@ -65,7 +71,8 @@
             justify-content: center;
             align-items: center;
             margin: 0;
-            padding: 5px 0;
+            padding: 8px 0 4px 0;
+            background-color: #ffffff;
         }
 
         .header-bg-banner img {
@@ -76,53 +83,56 @@
         }
 
         .header-details {
+            background-color: #ffffff;
             text-align: center;
-            margin: 10px 0 15px 0;
+            margin: 0;
+            padding: 12px 15px 18px 15px;
             display: flex;
             flex-direction: column;
             align-items: center;
-            gap: 6px;
-            padding: 0 15px;
+            gap: 7px;
             width: 100%;
         }
 
         .tagline {
-            font-family: 'Georgia', serif;
-            font-size: 1.2rem;
+            font-family: var(--font-serif);
+            font-size: 1.45rem;
             color: var(--header-text);
             font-weight: 700;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.6px;
             margin: 0;
         }
 
         .hours-badge {
             display: inline-block;
-            background-color: var(--brand-pink);
+            background: linear-gradient(135deg, var(--brand-pink), var(--dark-dark-pink));
             color: #ffffff;
-            padding: 3px 14px;
-            border-radius: 15px;
+            padding: 4px 16px;
+            border-radius: 20px;
             font-size: 0.85rem;
             font-weight: 600;
-            letter-spacing: 0.5px;
-            box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+            letter-spacing: 0.6px;
+            box-shadow: 0 2px 8px rgba(114, 0, 51, 0.15);
+            border: 1px solid rgba(197, 160, 89, 0.45);
         }
 
         .quote-text {
-            font-family: 'Georgia', serif;
+            font-family: var(--font-serif);
             font-style: italic;
-            font-size: 1rem;
+            font-size: 1.15rem;
             color: var(--dark-dark-pink);
             font-weight: 700;
             max-width: 650px;
             margin: 2px 0 0 0;
-            line-height: 1.3;
+            line-height: 1.35;
         }
 
         /* NAVIGATION BAR */
         nav {
             background-color: var(--nav-blue);
             padding: 8px 10px;
-            box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            border-bottom: 2px solid rgba(197, 160, 89, 0.55);
             position: sticky;
             top: 0;
             z-index: 1000;
@@ -143,9 +153,9 @@
             font-weight: 600;
             text-decoration: none;
             font-size: 0.95rem;
-            padding: 4px 10px;
+            padding: 4px 12px;
             border-radius: 4px;
-            transition: all 0.3s ease;
+            transition: all 0.25s ease;
             display: inline-block;
         }
 
@@ -153,6 +163,7 @@
         nav ul li a.active {
             background-color: #ffffff;
             color: var(--brand-pink);
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
         }
 
         /* LANGUAGE SWITCHER STYLES */
@@ -163,7 +174,7 @@
             gap: 12px;
             margin-top: 8px;
             padding-top: 6px;
-            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            border-top: 1px solid rgba(255, 255, 255, 0.22);
             font-size: 0.88rem;
             color: #ffffff;
         }
@@ -178,7 +189,7 @@
         }
 
         .language-switcher a:hover {
-            background-color: rgba(255, 255, 255, 0.2);
+            background-color: rgba(255, 255, 255, 0.22);
             color: #ffffff;
         }
 
@@ -189,25 +200,96 @@
         }
 
         .welcome-banner {
-            background-color: var(--header-pink);
+            background: linear-gradient(135deg, var(--header-pink) 0%, #fff0f6 50%, var(--header-pink) 100%);
             text-align: center;
-            padding: 14px 15px;
+            padding: 18px 15px;
             border-bottom: 1px solid #f2cdd9;
         }
 
         .welcome-banner h2 {
             margin: 0;
             color: var(--header-text);
-            font-size: 1.3rem;
+            font-size: 1.55rem;
             font-weight: 700;
-            font-family: 'Georgia', serif;
-            letter-spacing: 0.3px;
+            font-family: var(--font-serif);
+            letter-spacing: 0.5px;
         }
 
         main {
             padding: 32px 15px;
             max-width: 1020px;
             margin: 0 auto;
+        }
+
+        /* Boutique Filter & Search Bar */
+        .filter-bar {
+            background: #ffffff;
+            border: 1px solid var(--border-soft);
+            border-top: 3px solid var(--accent-gold);
+            border-radius: 10px;
+            padding: 18px 20px;
+            margin-bottom: 28px;
+            box-shadow: 0 4px 14px rgba(114, 0, 51, 0.04);
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .filter-top-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .search-input-wrap {
+            position: relative;
+            flex: 1 1 260px;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 10px 14px;
+            border: 1px solid #e5c6d4;
+            border-radius: 6px;
+            font-family: var(--font-sans);
+            font-size: 0.92rem;
+            color: var(--text-dark);
+            background-color: #fffdfd;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: var(--brand-pink);
+            box-shadow: 0 0 0 3px rgba(224, 75, 130, 0.14);
+        }
+
+        .filter-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .filter-pill {
+            background-color: #fff6fa;
+            color: var(--header-text);
+            border: 1px solid var(--border-soft);
+            border-radius: 20px;
+            padding: 6px 14px;
+            font-family: var(--font-sans);
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .filter-pill:hover,
+        .filter-pill.active {
+            background: linear-gradient(135deg, var(--brand-pink), var(--dark-dark-pink));
+            color: #ffffff;
+            border-color: var(--accent-gold);
         }
 
         /* Services Grid */
@@ -222,16 +304,17 @@
             background: #ffffff;
             padding: 24px 22px;
             border-radius: 10px;
-            box-shadow: 0 4px 14px rgba(114, 0, 51, 0.05);
+            box-shadow: 0 4px 16px rgba(114, 0, 51, 0.05);
             border: 1px solid #f5e6ed;
             border-top: 4px solid var(--brand-pink);
             position: relative;
-            transition: transform 0.22s ease, box-shadow 0.22s ease;
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
         }
 
         .service-card:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 8px 22px rgba(114, 0, 51, 0.09);
+            transform: translateY(-4px);
+            box-shadow: 0 10px 24px rgba(114, 0, 51, 0.09);
+            border-color: rgba(197, 160, 89, 0.5);
         }
 
         .service-card-header {
@@ -251,16 +334,16 @@
         }
 
         .service-icon {
-            width: 40px;
-            height: 40px;
-            min-width: 40px;
-            border-radius: 9px;
-            background-color: var(--header-pink);
+            width: 42px;
+            height: 42px;
+            min-width: 42px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, var(--header-pink), #fff7fb);
             color: var(--header-text);
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            border: 1px solid var(--border-soft);
+            border: 1px solid rgba(197, 160, 89, 0.45);
         }
 
         .service-icon svg {
@@ -275,18 +358,19 @@
 
         .service-card h3 {
             color: var(--header-text);
-            font-size: 1.15rem;
+            font-size: 1.3rem;
             margin: 0;
-            font-family: 'Georgia', serif;
+            font-family: var(--font-serif);
+            font-weight: 700;
             letter-spacing: 0.2px;
-            line-height: 1.3;
+            line-height: 1.25;
         }
 
         .service-number {
-            font-size: 1.35rem;
+            font-size: 1.45rem;
             font-weight: 700;
-            color: #e9c4d4;
-            font-family: 'Georgia', serif;
+            color: var(--accent-gold);
+            font-family: var(--font-serif);
             line-height: 1;
             flex-shrink: 0;
         }
@@ -295,7 +379,7 @@
             list-style-type: none;
             padding-left: 0;
             color: #3d3d3d;
-            font-size: 0.95rem;
+            font-size: 0.94rem;
             line-height: 1.6;
             margin: 0;
         }
@@ -335,6 +419,18 @@
             margin-bottom: 0;
         }
 
+        .no-results-note {
+            display: none;
+            text-align: center;
+            padding: 24px;
+            background: #ffffff;
+            border: 1px dashed var(--accent-gold);
+            border-radius: 10px;
+            color: var(--header-text);
+            font-weight: 600;
+            margin-bottom: 24px;
+        }
+
         /* Price Disclaimer Card */
         .disclaimer-card {
             background: #ffffff;
@@ -343,7 +439,7 @@
             padding: 20px 22px;
             border-radius: 0 10px 10px 0;
             margin-top: 30px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
             display: flex;
             align-items: flex-start;
             gap: 14px;
@@ -361,6 +457,7 @@
             min-width: 36px;
             border-radius: 50%;
             background-color: var(--header-pink);
+            border: 1px solid rgba(197, 160, 89, 0.45);
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -379,10 +476,11 @@
 
         .disclaimer-card h4 {
             color: var(--header-text);
-            font-size: 1.15rem;
+            font-size: 1.3rem;
             margin-top: 0;
             margin-bottom: 6px;
-            font-family: 'Georgia', serif;
+            font-family: var(--font-serif);
+            font-weight: 700;
         }
 
         .disclaimer-card p {
@@ -396,10 +494,10 @@
         .reviews-section {
             margin-top: 50px;
             background: #ffffff;
-            padding: 30px 25px;
+            padding: 32px 25px;
             border-radius: 10px;
             border: 1px solid #f5e6ed;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
         }
 
         .reviews-header {
@@ -414,14 +512,15 @@
 
         .reviews-header h2 {
             color: var(--header-text);
-            font-family: 'Georgia', serif;
-            font-size: 1.8rem;
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            font-weight: 700;
             margin: 0 0 10px 0;
         }
 
         .overall-rating {
             font-size: 2.2rem;
-            font-weight: bold;
+            font-weight: 700;
             color: var(--header-text);
             display: flex;
             align-items: center;
@@ -446,6 +545,12 @@
             border-left: 4px solid var(--brand-pink);
             padding: 20px;
             border-radius: 0 8px 8px 0;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .review-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(114, 0, 51, 0.06);
         }
 
         body.rtl-active .review-card {
@@ -461,12 +566,13 @@
             margin-bottom: 4px;
             display: flex;
             justify-content: space-between;
+            gap: 10px;
         }
 
         .review-date {
             font-size: 0.8rem;
             color: #777;
-            font-weight: normal;
+            font-weight: 500;
         }
 
         .review-stars {
@@ -479,13 +585,13 @@
             color: #444;
             font-size: 0.95rem;
             margin: 0;
-            line-height: 1.5;
+            line-height: 1.55;
         }
 
         .customer-note-photo {
             text-align: center;
             margin: 25px 0 35px 0;
-            padding: 15px;
+            padding: 16px;
             background: #fdf6f9;
             border: 1px solid #f2cdd9;
             border-radius: 8px;
@@ -496,7 +602,7 @@
             max-width: 360px;
             height: auto;
             border-radius: 6px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
             cursor: pointer;
             display: inline-block;
         }
@@ -520,8 +626,9 @@
         .write-review-box h3 {
             color: var(--header-text);
             margin-top: 0;
-            font-family: 'Georgia', serif;
-            font-size: 1.3rem;
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 700;
             margin-bottom: 15px;
         }
 
@@ -578,22 +685,35 @@
         .button {
             display: inline-flex;
             align-items: center;
+            justify-content: center;
             gap: 8px;
-            background-color: var(--brand-pink);
+            background: linear-gradient(135deg, var(--brand-pink), #c9376e);
             color: white;
             padding: 11px 22px;
             border-radius: 5px;
             text-decoration: none;
             font-weight: 600;
             font-size: 0.95rem;
-            transition: background 0.25s ease, transform 0.2s ease;
-            border: none;
+            transition: background 0.25s ease, transform 0.2s ease, box-shadow 0.2s ease;
+            border: 1px solid rgba(197, 160, 89, 0.45);
             cursor: pointer;
         }
 
         .button:hover {
-            background-color: #990033;
+            background: linear-gradient(135deg, #990033, var(--dark-dark-pink));
             transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(114, 0, 51, 0.2);
+        }
+
+        .button-secondary {
+            background: #ffffff;
+            color: var(--header-text);
+            border: 1px solid var(--accent-gold);
+        }
+
+        .button-secondary:hover {
+            background: #fff7fb;
+            color: var(--brand-pink);
         }
 
         .button svg {
@@ -618,6 +738,21 @@
             border: 1px solid #a5d6a7;
         }
 
+        .showcase-heading {
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--header-text);
+            margin: 0 0 8px 0;
+        }
+
+        .cta-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+
         /* LIGHTBOX MODAL */
         .lightbox {
             display: none;
@@ -637,7 +772,7 @@
             max-width: 90%;
             max-height: 80%;
             border-radius: 4px;
-            box-shadow: 0 5px 25px rgba(0,0,0,0.5);
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.5);
         }
 
         .lightbox-caption {
@@ -662,13 +797,84 @@
             color: var(--brand-pink);
         }
 
+        /* FITTING REQUEST MODAL */
+        .modal-backdrop {
+            display: none;
+            position: fixed;
+            z-index: 2100;
+            inset: 0;
+            background-color: rgba(34, 8, 20, 0.72);
+            backdrop-filter: blur(4px);
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+        }
+
+        .modal-backdrop.open {
+            display: flex;
+        }
+
+        .modal-panel {
+            background: #ffffff;
+            border: 2px solid var(--accent-gold);
+            border-radius: 12px;
+            width: 100%;
+            max-width: 480px;
+            padding: 26px 24px;
+            position: relative;
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+        }
+
+        .modal-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #f2cdd9;
+            padding-bottom: 12px;
+            margin-bottom: 18px;
+        }
+
+        .modal-header h3 {
+            margin: 0;
+            font-family: var(--font-serif);
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: var(--header-text);
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            font-size: 28px;
+            line-height: 1;
+            color: var(--header-text);
+            cursor: pointer;
+            padding: 0 4px;
+        }
+
+        .modal-close:hover {
+            color: var(--brand-pink);
+        }
+
+        /* SCROLL REVEAL */
+        .reveal-item {
+            opacity: 0;
+            transform: translateY(16px);
+            transition: opacity 0.55s ease, transform 0.55s ease;
+        }
+
+        .reveal-item.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
         /* FOOTER & ANNOUNCEMENT STYLING */
         footer {
             background-color: var(--header-pink);
             color: var(--text-dark);
             padding: 35px 20px;
             margin-top: 25px;
-            border-top: 1px solid #f2cdd9;
+            border-top: 2px solid rgba(197, 160, 89, 0.45);
         }
 
         .footer-container {
@@ -692,7 +898,7 @@
             border-radius: 2px;
             padding: 24px;
             width: 100%;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
             text-align: left;
         }
 
@@ -702,8 +908,8 @@
 
         .announcement-main-title {
             color: var(--header-text);
-            font-family: 'Georgia', serif;
-            font-size: 1.35rem;
+            font-family: var(--font-serif);
+            font-size: 1.55rem;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 1.2px;
@@ -724,8 +930,8 @@
 
         .policy-section-title {
             color: var(--header-text);
-            font-family: 'Georgia', serif;
-            font-size: 0.92rem;
+            font-family: var(--font-serif);
+            font-size: 1.05rem;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.6px;
@@ -740,8 +946,8 @@
         }
 
         .announcement-thankyou {
-            font-family: 'Georgia', serif;
-            font-size: 0.82rem;
+            font-family: var(--font-serif);
+            font-size: 0.95rem;
             font-weight: 700;
             color: var(--brand-pink);
             text-transform: uppercase;
@@ -752,8 +958,8 @@
         }
 
         .announcement-shop-name {
-            font-family: 'Georgia', serif;
-            font-size: 0.88rem;
+            font-family: var(--font-serif);
+            font-size: 1rem;
             font-weight: 700;
             color: var(--header-text);
             letter-spacing: 1px;
@@ -768,8 +974,8 @@
 
         .footer-column h4 {
             color: var(--header-text);
-            font-family: 'Georgia', serif;
-            font-size: 1.8rem;
+            font-family: var(--font-serif);
+            font-size: 2rem;
             font-weight: 700;
             margin-top: 0;
             margin-bottom: 12px;
@@ -796,7 +1002,7 @@
             height: auto;
             border-radius: 6px;
             margin-top: 15px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
             display: block;
             cursor: pointer;
         }
@@ -841,6 +1047,51 @@
             color: #666;
         }
 
+        /* MOBILE QUICK ACTION BAR */
+        .mobile-quick-bar {
+            display: none;
+        }
+
+        @media (max-width: 767px) {
+            body {
+                padding-bottom: 64px;
+            }
+
+            .mobile-quick-bar {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                z-index: 1500;
+                background: #ffffff;
+                border-top: 2px solid var(--accent-gold);
+                box-shadow: 0 -4px 14px rgba(114, 0, 51, 0.12);
+            }
+
+            .mobile-quick-bar a,
+            .mobile-quick-bar button {
+                background: none;
+                border: none;
+                border-right: 1px solid #f2cdd9;
+                padding: 11px 6px;
+                font-family: var(--font-sans);
+                font-size: 0.8rem;
+                font-weight: 700;
+                color: var(--header-text);
+                text-decoration: none;
+                text-align: center;
+                cursor: pointer;
+            }
+
+            .mobile-quick-bar button:last-child {
+                border-right: none;
+                background: var(--brand-pink);
+                color: #ffffff;
+            }
+        }
+
         /* DESKTOP MEDIA QUERIES */
         @media (min-width: 768px) {
             .header-bg-banner img {
@@ -857,7 +1108,7 @@
                 padding: 5px 15px;
             }
             .welcome-banner h2 {
-                font-size: 1.5rem;
+                font-size: 1.75rem;
             }
             main {
                 padding: 36px 20px;
@@ -948,11 +1199,31 @@
     </section>
 
     <main>
+        <!-- Filter & Search Bar -->
+        <div class="filter-bar">
+            <div class="filter-top-row">
+                <div class="search-input-wrap">
+                    <input type="search" id="serviceSearch" class="search-input" placeholder="Search services (e.g., Euro Hem, Bustles, Zipper, Collar)..." oninput="filterServices()">
+                </div>
+                <button type="button" class="button" onclick="openFittingModal()">Request a Fitting</button>
+            </div>
+            <div class="filter-pills" id="categoryPills">
+                <button type="button" class="filter-pill active" onclick="setCategoryFilter('all', this)">All Services</button>
+                <button type="button" class="filter-pill" onclick="setCategoryFilter('bridal', this)">Bridal &amp; Formal</button>
+                <button type="button" class="filter-pill" onclick="setCategoryFilter('everyday', this)">Pants, Shirts &amp; Skirts</button>
+                <button type="button" class="filter-pill" onclick="setCategoryFilter('outerwear', this)">Suits, Leather &amp; Misc</button>
+            </div>
+        </div>
+
+        <div id="noServiceResults" class="no-results-note">
+            No matching services found. Try another keyword or reset the category filter.
+        </div>
+
         <!-- Services Grid -->
         <div class="services-grid">
 
             <!-- Category 01 -->
-            <div class="service-card">
+            <div class="service-card reveal-item" data-group="everyday">
                 <div class="service-card-header">
                     <div class="service-title-group">
                         <span class="service-icon" aria-hidden="true">
@@ -991,7 +1262,7 @@
             </div>
 
             <!-- Category 02 -->
-            <div class="service-card">
+            <div class="service-card reveal-item" data-group="everyday">
                 <div class="service-card-header">
                     <div class="service-title-group">
                         <span class="service-icon" aria-hidden="true">
@@ -1016,7 +1287,7 @@
             </div>
 
             <!-- Category 03 -->
-            <div class="service-card">
+            <div class="service-card reveal-item" data-group="everyday">
                 <div class="service-card-header">
                     <div class="service-title-group">
                         <span class="service-icon" aria-hidden="true">
@@ -1041,7 +1312,7 @@
             </div>
 
             <!-- Category 04 -->
-            <div class="service-card">
+            <div class="service-card reveal-item" data-group="bridal">
                 <div class="service-card-header">
                     <div class="service-title-group">
                         <span class="service-icon" aria-hidden="true">
@@ -1067,7 +1338,7 @@
             </div>
 
             <!-- Category 05 -->
-            <div class="service-card">
+            <div class="service-card reveal-item" data-group="bridal">
                 <div class="service-card-header">
                     <div class="service-title-group">
                         <span class="service-icon" aria-hidden="true">
@@ -1097,7 +1368,7 @@
             </div>
 
             <!-- Category 06 -->
-            <div class="service-card">
+            <div class="service-card reveal-item" data-group="outerwear">
                 <div class="service-card-header">
                     <div class="service-title-group">
                         <span class="service-icon" aria-hidden="true">
@@ -1124,7 +1395,7 @@
             </div>
 
             <!-- Category 07 -->
-            <div class="service-card">
+            <div class="service-card reveal-item" data-group="outerwear">
                 <div class="service-card-header">
                     <div class="service-title-group">
                         <span class="service-icon" aria-hidden="true">
@@ -1150,7 +1421,7 @@
             </div>
 
             <!-- Category 08 -->
-            <div class="service-card">
+            <div class="service-card reveal-item" data-group="outerwear">
                 <div class="service-card-header">
                     <div class="service-title-group">
                         <span class="service-icon" aria-hidden="true">
@@ -1181,7 +1452,7 @@
         </div>
 
         <!-- Pricing Policy Disclaimer Box -->
-        <div class="disclaimer-card">
+        <div class="disclaimer-card reveal-item">
             <span class="disclaimer-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24">
                     <circle cx="12" cy="12" r="9"/>
@@ -1198,7 +1469,7 @@
         </div>
 
         <!-- Customer Reviews Section -->
-        <section class="reviews-section">
+        <section class="reviews-section reveal-item">
             <div class="reviews-header">
                 <h2>Customer Reviews &amp; Testimonials</h2>
                 <div class="overall-rating">
@@ -1294,24 +1565,72 @@
         </section>
 
         <!-- Video Demonstration Showcase -->
-        <div style="text-align: center; margin-top: 50px;">
-            <h2>Master Tailoring in Action</h2>
+        <div class="reveal-item" style="text-align: center; margin-top: 50px;">
+            <h2 class="showcase-heading">Master Tailoring in Action</h2>
             <p style="font-size: 1rem; color: #555555; max-width: 800px; margin: 0 auto 20px auto;">
-                The video below shows the careful pinning, fitting, and stitching techniques our tailors use for custom alterations.
+                From delicate bridal lace and structured suiting to everyday hems, every garment is tailored with precision and personal care.
             </p>
         </div>
 
-        <div style="text-align: center; margin-top: 35px;">
+        <div class="reveal-item" style="text-align: center; margin-top: 35px;">
             <p style="font-size: 1.05rem; color: #444444; margin-bottom: 15px;">Have questions about a specific alteration or custom design?</p>
-            <a href="contact.html" class="button">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                    <polyline points="22,6 12,13 2,6"/>
-                </svg>
-                Contact Us Today
-            </a>
+            <div class="cta-actions">
+                <button type="button" class="button" onclick="openFittingModal()">Request a Fitting</button>
+                <a href="contact.html" class="button button-secondary">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                        <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                    Contact Us Today
+                </a>
+            </div>
         </div>
     </main>
+
+    <!-- Fitting Request Modal -->
+    <div id="fittingModal" class="modal-backdrop" onclick="handleBackdropClose(event)">
+        <div class="modal-panel" onclick="event.stopPropagation()">
+            <div class="modal-header">
+                <h3>Request a Fitting</h3>
+                <button type="button" class="modal-close" onclick="closeFittingModal()" aria-label="Close modal">&times;</button>
+            </div>
+            <form id="fittingForm" onsubmit="handleFittingSubmit(event)">
+                <div class="form-group">
+                    <label for="clientName">Your Name *</label>
+                    <input type="text" id="clientName" class="form-control" placeholder="Full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="clientPhone">Phone or Email *</label>
+                    <input type="text" id="clientPhone" class="form-control" placeholder="(414) 555-0199 or email" required>
+                </div>
+                <div class="form-group">
+                    <label for="garmentType">Garment Category</label>
+                    <select id="garmentType" class="form-control">
+                        <option value="Wedding Dress">Wedding Dress</option>
+                        <option value="Prom & Casual Dresses">Prom &amp; Casual Dresses</option>
+                        <option value="Pants, Slacks, Jeans">Pants, Slacks, Jeans</option>
+                        <option value="T-Shirts, Blouses, Dress Shirts">T-Shirts, Blouses, Dress Shirts</option>
+                        <option value="Skirt">Skirt</option>
+                        <option value="Suits, Coats, Jackets">Suits, Coats, Jackets</option>
+                        <option value="Leather">Leather</option>
+                        <option value="Miscellaneous">Miscellaneous</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="eventDate">Event / Needed By Date</label>
+                    <input type="date" id="eventDate" class="form-control">
+                </div>
+                <div class="form-group">
+                    <label for="fittingNotes">Alteration Notes</label>
+                    <textarea id="fittingNotes" class="form-control" rows="3" placeholder="Tell us about hemming, bustle, zipper, or fit adjustments..."></textarea>
+                </div>
+                <button type="submit" class="button" style="width: 100%;">Send Fitting Request</button>
+            </form>
+            <div id="fittingStatus" class="status-message">
+                Thank you! Your fitting request details are ready. You can also call us at (414) 467-2291 to confirm your appointment.
+            </div>
+        </div>
+    </div>
 
     <!-- Lightbox Modal -->
     <div id="lightbox" class="lightbox" onclick="closeLightbox()">
@@ -1380,8 +1699,16 @@
         </div>
     </footer>
 
+    <!-- Mobile Quick Action Bar -->
+    <div class="mobile-quick-bar" aria-label="Quick actions">
+        <a href="tel:4144672291">Call Shop</a>
+        <a href="#contact">Location</a>
+        <button type="button" onclick="openFittingModal()">Book Fitting</button>
+    </div>
+
     <script>
         let currentRating = 5;
+        let activeCategory = 'all';
 
         function setRating(rating) {
             currentRating = rating;
@@ -1438,6 +1765,59 @@
             }, 4000);
         }
 
+        function setCategoryFilter(category, btnEl) {
+            activeCategory = category;
+            document.querySelectorAll('#categoryPills .filter-pill').forEach((btn) => {
+                btn.classList.remove('active');
+            });
+            if (btnEl) {
+                btnEl.classList.add('active');
+            }
+            filterServices();
+        }
+
+        function filterServices() {
+            const query = (document.getElementById('serviceSearch').value || '').trim().toLowerCase();
+            const cards = document.querySelectorAll('.services-grid .service-card');
+            let visibleCount = 0;
+
+            cards.forEach((card) => {
+                const group = card.getAttribute('data-group') || '';
+                const text = card.textContent.toLowerCase();
+                const matchesCategory = activeCategory === 'all' || group === activeCategory;
+                const matchesQuery = !query || text.includes(query);
+
+                if (matchesCategory && matchesQuery) {
+                    card.style.display = '';
+                    visibleCount += 1;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            document.getElementById('noServiceResults').style.display = visibleCount === 0 ? 'block' : 'none';
+        }
+
+        function openFittingModal() {
+            document.getElementById('fittingModal').classList.add('open');
+        }
+
+        function closeFittingModal() {
+            document.getElementById('fittingModal').classList.remove('open');
+        }
+
+        function handleBackdropClose(event) {
+            if (event.target.id === 'fittingModal') {
+                closeFittingModal();
+            }
+        }
+
+        function handleFittingSubmit(event) {
+            event.preventDefault();
+            document.getElementById('fittingStatus').style.display = 'block';
+            document.getElementById('fittingForm').reset();
+        }
+
         function openLightbox(img) {
             const lightbox = document.getElementById('lightbox');
             const lightboxImg = document.getElementById('lightbox-img');
@@ -1473,6 +1853,23 @@
                 document.body.classList.remove('rtl-active');
             }
         }
+
+        (function initScrollReveal() {
+            const items = document.querySelectorAll('.reveal-item');
+            if (!('IntersectionObserver' in window)) {
+                items.forEach((el) => el.classList.add('is-visible'));
+                return;
+            }
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.08 });
+            items.forEach((el) => observer.observe(el));
+        })();
     </script>
     <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
