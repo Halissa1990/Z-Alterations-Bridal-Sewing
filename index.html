@@ -6,16 +6,16 @@
     <title>Z Alterations &amp; Bridal Sewing LLC</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --header-pink: #fce1ed; /* Soft pink background */
+            --header-pink: #fce1ed;
             --header-text: #720033;
             --nav-blue: #4ba3f0;
             --nav-text: #ffffff;
-            --brand-pink: #e04b82; /* Brighter, more vibrant pink */
+            --brand-pink: #e04b82;
             --accent-gold: #c5a059;
-            --dark-dark-pink: #720033; /* Dark dark pink color */
+            --dark-dark-pink: #720033;
             --text-dark: #333333;
             --bg-light: #f7f9fa;
             --border-soft: #f0d7e3;
@@ -31,7 +31,7 @@
             font-family: var(--font-sans);
             margin: 0;
             padding: 0;
-            top: 0px !important;
+            top: 0 !important;
             background-color: var(--bg-light);
             color: var(--text-dark);
             line-height: 1.6;
@@ -39,7 +39,6 @@
             scroll-behavior: smooth;
         }
 
-        /* RTL Layout adjustment when Arabic is selected */
         body.rtl-active {
             direction: rtl;
             text-align: right;
@@ -177,7 +176,7 @@
             color: var(--brand-pink);
         }
 
-        /* LANGUAGE SWITCHER STYLES */
+        /* LANGUAGE SWITCHER */
         .language-switcher {
             display: flex;
             justify-content: center;
@@ -255,6 +254,60 @@
             outline: none;
         }
 
+        /* HOLIDAY HOURS SPOTLIGHT CARD */
+        .holiday-card {
+            background: #ffffff;
+            padding: 24px 22px;
+            border-radius: 10px;
+            box-shadow: 0 6px 20px rgba(114, 0, 51, 0.06);
+            border: 1px solid #f5e6ed;
+            border-top: 4px solid var(--accent-gold);
+            margin-bottom: 28px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 18px;
+            text-align: center;
+        }
+
+        .holiday-card h2 {
+            color: var(--header-text);
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            margin: 0;
+        }
+
+        .holiday-card p {
+            max-width: 680px;
+            margin: 0;
+            color: #444444;
+        }
+
+        .lightbox-trigger {
+            background: transparent;
+            border: 0;
+            padding: 0;
+            cursor: pointer;
+            display: inline-block;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .lightbox-trigger:focus-visible {
+            outline: 3px solid var(--brand-pink);
+            outline-offset: 3px;
+        }
+
+        .holiday-card img {
+            width: 100%;
+            max-width: 440px;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+            border: 1px solid var(--border-soft);
+            box-shadow: 0 6px 18px rgba(114, 0, 51, 0.12);
+        }
+
         /* WHY CHOOSE US CARD */
         .difference-card {
             background: #ffffff;
@@ -277,15 +330,19 @@
             border-color: rgba(197, 160, 89, 0.5);
         }
 
-        .difference-card img {
+        .difference-card .lightbox-trigger {
             width: 100%;
             max-width: 400px;
+        }
+
+        .difference-card img {
+            width: 100%;
             height: auto;
             border-radius: 8px;
             box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
             border: 1px solid var(--border-soft);
             object-fit: cover;
-            cursor: pointer;
+            display: block;
         }
 
         .difference-content h2 {
@@ -361,7 +418,7 @@
             color: #444444;
         }
 
-        /* BESPOKE TAILORING SPOTLIGHT CARD (BEFORE FOOTER) */
+        /* BESPOKE TAILORING SPOTLIGHT CARD */
         .bespoke-card {
             background: #ffffff;
             padding: 32px 24px;
@@ -465,36 +522,38 @@
             display: none;
             position: fixed;
             z-index: 2000;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(0, 0, 0, 0.85);
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.88);
             justify-content: center;
             align-items: center;
             flex-direction: column;
+            padding: 20px;
         }
 
         .lightbox-content {
-            max-width: 90%;
-            max-height: 80%;
-            border-radius: 4px;
-            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.5);
+            max-width: 92vw;
+            max-height: 82vh;
+            border-radius: 6px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.55);
+            background: #ffffff;
         }
 
         .lightbox-caption {
             color: #ffffff;
-            margin-top: 15px;
-            font-size: 1.1rem;
+            margin-top: 14px;
+            font-size: 1.05rem;
             text-align: center;
         }
 
         .lightbox-close {
             position: absolute;
-            top: 20px;
-            right: 35px;
+            top: 16px;
+            right: 24px;
+            background: transparent;
+            border: 0;
             color: #ffffff;
             font-size: 40px;
+            line-height: 1;
             font-weight: bold;
             cursor: pointer;
             transition: color 0.2s ease;
@@ -504,13 +563,14 @@
             color: var(--brand-pink);
         }
 
-        /* FOOTER & ANNOUNCEMENT STYLING */
+        /* FOOTER */
         footer {
             background-color: var(--header-pink);
             color: var(--text-dark);
             padding: 35px 20px;
             margin-top: 25px;
             border-top: 2px solid rgba(197, 160, 89, 0.45);
+            scroll-margin-top: 90px;
         }
 
         .footer-container {
@@ -640,7 +700,6 @@
             margin-top: 15px;
             box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
             display: block;
-            cursor: pointer;
         }
 
         .social {
@@ -736,7 +795,7 @@
             body.rtl-active .difference-card {
                 text-align: right;
             }
-            .difference-card img {
+            .difference-card .lightbox-trigger {
                 width: 45%;
             }
             .difference-content {
@@ -811,7 +870,7 @@
             <div class="header-details">
                 <div class="tagline">Elegance. Perfect Fit. Custom Sewing.</div>
                 <div class="hours-badge">Open Mon–Sat</div>
-                <p class="quote-text">"Over 20 years of expert sewing and custom alterations for men and women."</p>
+                <p class="quote-text">"Over 22 years of expert sewing and custom alterations for men and women."</p>
             </div>
         </div>
     </header>
@@ -826,7 +885,6 @@
             <li><a href="https://book.squareup.com/appointments/4eaj8n0b1p2fkf/location/L4RD7P1H0RGZ4/services" target="_blank" rel="noopener" class="nav-book-btn">Book Now</a></li>
         </ul>
 
-        <!-- Language Selector Bar -->
         <div class="language-switcher">
             <a href="javascript:void(0)" onclick="translatePage('en')">English</a> |
             <a href="javascript:void(0)" onclick="translatePage('zh-CN')">中文</a> |
@@ -843,14 +901,25 @@
     <main>
         <!-- Featured Video -->
         <div class="video-container reveal-item">
-            <video id="featuredVideo18" controls autoplay loop muted playsinline>
+            <video id="featuredVideo18" controls autoplay loop muted playsinline preload="metadata">
                 <source src="images/video18.MP4" type="video/mp4">
                 Your browser does not support the video tag.
             </video>
         </div>
 
+        <!-- Holiday Hours Spotlight -->
+        <section class="holiday-card reveal-item" aria-label="Holiday Hours">
+            <h2>Holiday Hours</h2>
+            <p>Closed on Christmas Eve, Christmas Day, New Year's Eve, and New Year's Day. Tap the flyer to open full view.</p>
+            <button type="button" class="lightbox-trigger" onclick="openLightbox(this.querySelector('img'))">
+                <img src="images/holiday-hours.jpg" alt="Z Alterations &amp; Bridal Sewing LLC Holiday Hours Flyer">
+            </button>
+        </section>
+
         <section class="difference-card reveal-item">
-            <img src="images/wedding.jpg" alt="Bridal Sewing Work" onclick="openLightbox(this)">
+            <button type="button" class="lightbox-trigger" onclick="openLightbox(this.querySelector('img'))">
+                <img src="images/wedding.jpg" alt="Bridal Sewing Work">
+            </button>
             <div class="difference-content">
                 <h2>Why Choose Us</h2>
                 <ul class="difference-list">
@@ -870,7 +939,6 @@
             <a href="services.html" class="button">See Our Services</a>
         </section>
 
-        <!-- BESPOKE TAILORING SPOTLIGHT (BEFORE FOOTER) -->
         <section class="bespoke-card reveal-item">
             <h2>Bespoke Tailoring &amp; Bridal Alterations in Greenfield, WI</h2>
             <p>From wedding gowns, formal dresses, and menswear suits to zipper repairs, leather adjustments, and custom sewing—every stitch is crafted for a clean, confident fit.</p>
@@ -883,15 +951,14 @@
     </main>
 
     <!-- Lightbox Modal -->
-    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
-        <span class="lightbox-close">&times;</span>
-        <img class="lightbox-content" id="lightbox-img" alt="Enlarged View">
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged image preview" onclick="closeLightbox()">
+        <button type="button" class="lightbox-close" aria-label="Close preview" onclick="closeLightbox()">&times;</button>
+        <img class="lightbox-content" id="lightbox-img" alt="Enlarged View" onclick="event.stopPropagation()">
         <div class="lightbox-caption" id="lightbox-caption"></div>
     </div>
 
     <footer id="contact">
         <div class="footer-container">
-            <!-- Announcement Box -->
             <div class="footer-announcement-box">
                 <div class="announcement-main-title">Important Information</div>
 
@@ -923,14 +990,16 @@
                 </p>
                 <p><a href="https://local.yahoo.com/info-236106218-kv-alterations-bridal-sewing-brookfield/" target="_blank" rel="noopener">Yahoo Local Listing</a></p>
 
-                <img src="images/image23.jpg" alt="Garment Customization Detail" class="footer-image" onclick="openLightbox(this)">
+                <button type="button" class="lightbox-trigger" onclick="openLightbox(this.querySelector('img'))">
+                    <img src="images/image23.jpg" alt="Garment Customization Detail" class="footer-image">
+                </button>
 
                 <div class="social">
                     <a href="https://www.facebook.com/z.alterations21/" target="_blank" rel="noopener">
                         <img src="images/facebook.png" alt="Facebook">
                     </a>
                     <a href="https://www.tiktok.com/@z.alterations?_r=1&_t=ZP-99l2O3nabra" target="_blank" rel="noopener">
-                        <img src="images/Tiktok.png" alt="TikTok">
+                        <img src="images/tiktok.png" alt="TikTok">
                     </a>
                     <a href="https://www.youtube.com/@zalterationsbridalsewing" target="_blank" rel="noopener">
                         <img src="images/youtube.jpg" alt="YouTube">
@@ -948,7 +1017,6 @@
         </div>
     </footer>
 
-    <!-- Mobile Quick Action Bar -->
     <div class="mobile-quick-bar" aria-label="Quick actions">
         <a href="tel:4144672291">Call Shop</a>
         <a href="#contact">Location</a>
@@ -961,18 +1029,31 @@
             const source = video ? video.querySelector('source') : null;
             if (!video || !source) return;
 
-            source.addEventListener('error', () => {
-                video.outerHTML = '<p style="color:#ffffff;padding:24px;text-align:center;margin:0;">Unable to load <strong>images/video18.MP4</strong>. Please verify the file is uploaded in the <code>images/</code> folder and encoded in H.264 MP4.</p>';
-            });
+            const showFallback = () => {
+                const container = video.parentElement;
+                if (!container) return;
+                container.innerHTML = '<p style="color:#ffffff;padding:24px;text-align:center;margin:0;">Unable to load <strong>images/video18.MP4</strong>. Please verify the file is uploaded in the <code>images/</code> folder and encoded in H.264 MP4.</p>';
+            };
+
+            video.addEventListener('error', showFallback);
+            source.addEventListener('error', showFallback);
         })();
 
+        function syncRtlWithTranslate() {
+            const isArabicCookie = document.cookie.includes('googtrans=/en/ar');
+            const isArabicHtml = document.documentElement.lang === 'ar';
+            document.body.classList.toggle('rtl-active', isArabicCookie || isArabicHtml);
+        }
+
         function openLightbox(img) {
+            if (!img) return;
             const lightbox = document.getElementById('lightbox');
             const lightboxImg = document.getElementById('lightbox-img');
             const lightboxCaption = document.getElementById('lightbox-caption');
 
             lightbox.style.display = 'flex';
-            lightboxImg.src = img.src;
+            lightboxImg.src = img.currentSrc || img.src;
+            lightboxImg.alt = img.alt;
             lightboxCaption.textContent = img.alt;
         }
 
@@ -980,26 +1061,26 @@
             document.getElementById('lightbox').style.display = 'none';
         }
 
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+        });
+
         function googleTranslateElementInit() {
             new google.translate.TranslateElement({
                 pageLanguage: 'en',
                 includedLanguages: 'en,zh-CN,es,ar',
                 autoDisplay: false
             }, 'google_translate_element');
+            syncRtlWithTranslate();
         }
 
         function translatePage(langCode) {
-            var select = document.querySelector('.goog-te-combo');
+            const select = document.querySelector('.goog-te-combo');
             if (select) {
                 select.value = langCode;
                 select.dispatchEvent(new Event('change'));
             }
-
-            if (langCode === 'ar') {
-                document.body.classList.add('rtl-active');
-            } else {
-                document.body.classList.remove('rtl-active');
-            }
+            document.body.classList.toggle('rtl-active', langCode === 'ar');
         }
 
         (function initScrollReveal() {
@@ -1018,7 +1099,9 @@
             }, { threshold: 0.08 });
             items.forEach((el) => observer.observe(el));
         })();
+
+        window.addEventListener('load', syncRtlWithTranslate);
     </script>
-    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>
