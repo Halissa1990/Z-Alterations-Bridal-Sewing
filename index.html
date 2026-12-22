@@ -254,26 +254,80 @@
             outline: none;
         }
 
-        /* HOLIDAY HOURS SPOTLIGHT CARD */
+        /* HOLIDAY HOURS SPOTLIGHT CARD WITH FLASH & SHIMMER */
+        @keyframes holidayGlow {
+            0%, 100% {
+                box-shadow: 0 6px 22px rgba(197, 160, 89, 0.25), 0 0 0 2px rgba(197, 160, 89, 0.35);
+            }
+            50% {
+                box-shadow: 0 10px 34px rgba(224, 75, 130, 0.35), 0 0 18px 4px rgba(255, 215, 128, 0.55);
+            }
+        }
+
+        @keyframes badgeFlash {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 rgba(197, 160, 89, 0.4);
+            }
+            50% {
+                transform: scale(1.04);
+                box-shadow: 0 0 14px rgba(255, 215, 128, 0.85);
+            }
+        }
+
+        @keyframes flashSweep {
+            0% {
+                transform: translateX(-140%) skewX(-22deg);
+                opacity: 0;
+            }
+            20% {
+                opacity: 0.75;
+            }
+            45% {
+                transform: translateX(220%) skewX(-22deg);
+                opacity: 0;
+            }
+            100% {
+                transform: translateX(220%) skewX(-22deg);
+                opacity: 0;
+            }
+        }
+
         .holiday-card {
-            background: #ffffff;
-            padding: 24px 22px;
-            border-radius: 10px;
-            box-shadow: 0 6px 20px rgba(114, 0, 51, 0.06);
-            border: 1px solid #f5e6ed;
-            border-top: 4px solid var(--accent-gold);
+            background: linear-gradient(180deg, #fffdf8 0%, #ffffff 55%, #fff5f9 100%);
+            padding: 28px 22px;
+            border-radius: 12px;
+            border: 2px solid var(--accent-gold);
             margin-bottom: 28px;
             display: flex;
             flex-direction: column;
             align-items: center;
-            gap: 18px;
+            gap: 16px;
             text-align: center;
+            position: relative;
+            overflow: hidden;
+            animation: holidayGlow 2.8s ease-in-out infinite;
+        }
+
+        .holiday-flash-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: linear-gradient(135deg, #b80f3c, var(--accent-gold), #b80f3c);
+            color: #ffffff;
+            font-size: 0.82rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 5px 16px;
+            border-radius: 999px;
+            animation: badgeFlash 2s ease-in-out infinite;
         }
 
         .holiday-card h2 {
             color: var(--header-text);
             font-family: var(--font-serif);
-            font-size: 1.8rem;
+            font-size: 2rem;
             margin: 0;
         }
 
@@ -291,11 +345,29 @@
             display: inline-block;
             border-radius: 8px;
             overflow: hidden;
+            position: relative;
         }
 
         .lightbox-trigger:focus-visible {
             outline: 3px solid var(--brand-pink);
             outline-offset: 3px;
+        }
+
+        .holiday-flash-wrap::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(
+                90deg,
+                rgba(255, 255, 255, 0) 0%,
+                rgba(255, 245, 200, 0.72) 50%,
+                rgba(255, 255, 255, 0) 100%
+            );
+            pointer-events: none;
+            animation: flashSweep 3.4s ease-in-out infinite;
         }
 
         .holiday-card img {
@@ -304,8 +376,8 @@
             height: auto;
             display: block;
             border-radius: 8px;
-            border: 1px solid var(--border-soft);
-            box-shadow: 0 6px 18px rgba(114, 0, 51, 0.12);
+            border: 2px solid rgba(197, 160, 89, 0.7);
+            box-shadow: 0 8px 22px rgba(114, 0, 51, 0.16);
         }
 
         /* WHY CHOOSE US CARD */
@@ -857,6 +929,15 @@
                 text-align: right;
             }
         }
+
+        /* Respect reduced-motion preference */
+        @media (prefers-reduced-motion: reduce) {
+            .holiday-card,
+            .holiday-flash-badge,
+            .holiday-flash-wrap::after {
+                animation: none;
+            }
+        }
     </style>
 </head>
 <body>
@@ -870,7 +951,7 @@
             <div class="header-details">
                 <div class="tagline">Elegance. Perfect Fit. Custom Sewing.</div>
                 <div class="hours-badge">Open Mon–Sat</div>
-                <p class="quote-text">"Over 22 years of expert sewing and custom alterations for men and women."</p>
+                <p class="quote-text">"Over 20 years of expert sewing and custom alterations for men and women."</p>
             </div>
         </div>
     </header>
@@ -909,9 +990,10 @@
 
         <!-- Holiday Hours Spotlight -->
         <section class="holiday-card reveal-item" aria-label="Holiday Hours">
+            <div class="holiday-flash-badge">&#10024; Holiday Notice &#10024;</div>
             <h2>Holiday Hours</h2>
             <p>Closed on Christmas Eve, Christmas Day, New Year's Eve, and New Year's Day. Tap the flyer to open full view.</p>
-            <button type="button" class="lightbox-trigger" onclick="openLightbox(this.querySelector('img'))">
+            <button type="button" class="lightbox-trigger holiday-flash-wrap" onclick="openLightbox(this.querySelector('img'))">
                 <img src="images/383FAF4E-5277-4C6F-90B5-2A555041B422.jpeg" alt="Z Alterations &amp; Bridal Sewing LLC Holiday Hours Flyer">
             </button>
         </section>
@@ -935,7 +1017,7 @@
 
         <section class="intro-card reveal-item">
             <h2>Expert Sewing &amp; Clothing Alterations</h2>
-            <p>Welcome to Z Alterations &amp; Bridal Sewing LLC. We have over 22 years of family experience making your everyday clothes and special dresses look perfect.</p>
+            <p>Welcome to Z Alterations &amp; Bridal Sewing LLC. We have over 20 years of family experience making your everyday clothes and special dresses look perfect.</p>
             <a href="services.html" class="button">See Our Services</a>
         </section>
 
